@@ -1,0 +1,14 @@
+{
+  "schema": "goosetype-instances-v2-summary",
+  "stage": "crop",
+  "source_images": 461,
+  "instances": 2203,
+  "queries": [
+    "a goose",
+    "a single goose",
+    "a flying goose",
+    "a goose bird",
+    "a gosling"
+  ],
+  "output": "data/crops_v2_full"
+}

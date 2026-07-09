@@ -1,0 +1,28 @@
+{
+  "schema": "goosetype-crop-quality-v1",
+  "records": 2203,
+  "status_counts": {
+    "review": 571,
+    "pass": 610,
+    "reject": 1022
+  },
+  "reason_counts": {
+    "small_pixel_side": 907,
+    "tiny_crop": 825,
+    "tiny_detector_box": 753,
+    "low_detector_score": 453,
+    "modest_pixel_side": 431,
+    "small_crop": 290,
+    "touches_crop_edge": 285,
+    "very_low_detector_score": 229,
+    "multiple_crop_edges": 118,
+    "extreme_aspect_ratio": 5
+  },
+  "threshold_notes": {
+    "tiny_crop": "crop area is less than 1% of source image",
+    "small_crop": "crop area is between 1% and 1.8% of source image",
+    "reject": "score < 0.42, very low detector score, or tiny crop",
+    "review": "score < 0.72, any image-edge contact, low detector score, or small crop",
+    "pass": "large enough, not edge-clipped, and detector confidence is not low"
+  }
+}
