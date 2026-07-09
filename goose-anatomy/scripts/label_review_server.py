@@ -14,7 +14,7 @@ from urllib.parse import parse_qs, unquote, urlparse
 ROOT = Path(__file__).resolve().parents[1]
 WEB_ROOT = ROOT / "web" / "labeler"
 DEFAULT_BATCHES = ("data/masks_v2_pass100", "data/masks_v2_pass100_b", "data/masks_v2_pass100_c")
-DEFAULT_CROP_METADATA = "data/crops_v2_full/metadata.json"
+DEFAULT_CROP_METADATA = ("data/crops_v2_full/metadata.json", "data/crops_goosetype_photos/metadata.json")
 ANATOMY_LABELS = (
     "full_goose_good",
     "full_goose_mask_bad",
@@ -36,7 +36,7 @@ def main() -> None:
     parser.add_argument("--host", default="127.0.0.1")
     parser.add_argument("--port", type=int, default=8765)
     parser.add_argument("--batch", action="append", default=None, help="Mask batch folder. Repeat to include several.")
-    parser.add_argument("--crop-metadata", default=DEFAULT_CROP_METADATA)
+    parser.add_argument("--crop-metadata", action="append", default=None)
     parser.add_argument("--no-crops", action="store_true", help="Only show masked batches, not the full crop inventory.")
     parser.add_argument("--labels", default="labels/mask_labels.jsonl")
     args = parser.parse_args()
@@ -44,7 +44,7 @@ def main() -> None:
     batches = tuple(args.batch or DEFAULT_BATCHES)
     state = LabelState(
         batches=[ROOT / batch for batch in batches],
-        crop_metadata=None if args.no_crops else ROOT / args.crop_metadata,
+        crop_metadata=[] if args.no_crops else [ROOT / path for path in (args.crop_metadata or DEFAULT_CROP_METADATA)],
         labels_path=ROOT / args.labels,
     )
     handler = make_handler(state)
@@ -55,7 +55,7 @@ def main() -> None:
 
 
 class LabelState:
-    def __init__(self, batches: list[Path], crop_metadata: Path | None, labels_path: Path) -> None:
+    def __init__(self, batches: list[Path], crop_metadata: list[Path], labels_path: Path) -> None:
         self.batches = batches
         self.crop_metadata = crop_metadata
         self.labels_path = labels_path
@@ -113,39 +113,41 @@ class LabelState:
         return rows
 
     def crop_items(self) -> list[dict]:
-        if self.crop_metadata is None or not self.crop_metadata.exists():
-            return []
-        batch_name = str(self.crop_metadata.parent.relative_to(ROOT))
         rows = []
         masked_crop_ids = self.masked_crop_ids()
-        for row in json.loads(self.crop_metadata.read_text(encoding="utf-8")):
-            item = public_item(row)
-            item.update(
-                {
-                    "id": row.get("id"),
-                    "item_kind": "crop",
-                    "batch": batch_name,
-                    "item_key": f"{batch_name}:{row.get('id')}",
-                    "already_masked": row.get("id") in masked_crop_ids,
-                    "asset_urls": {
-                        "crop": asset_url(row.get("crop_path")),
-                        "cutout": None,
-                        "silhouette": None,
-                        "mask": None,
-                    },
-                }
-            )
-            rows.append(item)
+        for metadata_path in self.crop_metadata:
+            if not metadata_path.exists():
+                continue
+            batch_name = str(metadata_path.parent.relative_to(ROOT))
+            for row in json.loads(metadata_path.read_text(encoding="utf-8")):
+                item = public_item(row)
+                item.update(
+                    {
+                        "id": row.get("id"),
+                        "item_kind": "crop",
+                        "batch": batch_name,
+                        "item_key": f"{batch_name}:{row.get('id')}",
+                        "already_masked": row.get("id") in masked_crop_ids,
+                        "asset_urls": {
+                            "crop": asset_url(row.get("crop_path")),
+                            "cutout": None,
+                            "silhouette": None,
+                            "mask": None,
+                        },
+                    }
+                )
+                rows.append(item)
         return rows
 
     def crop_lookup(self) -> dict[str, dict]:
-        if self.crop_metadata is None or not self.crop_metadata.exists():
-            return {}
-        return {
-            row.get("id"): row
-            for row in json.loads(self.crop_metadata.read_text(encoding="utf-8"))
-            if row.get("id")
-        }
+        lookup = {}
+        for metadata_path in self.crop_metadata:
+            if not metadata_path.exists():
+                continue
+            for row in json.loads(metadata_path.read_text(encoding="utf-8")):
+                if row.get("id"):
+                    lookup.setdefault(row["id"], row)
+        return lookup
 
     def masked_crop_ids(self) -> set[str]:
         ids = set()

@@ -1,0 +1,30 @@
+{
+  "schema": "goosetype-instances-v2-summary",
+  "stage": "crop",
+  "source_images": 69,
+  "instances": 278,
+  "queries": [
+    "a goose",
+    "a single goose",
+    "a flying goose",
+    "a goose bird",
+    "a gosling"
+  ],
+  "output": "data/crops_goosetype_photos",
+  "cnn_anatomy_label_counts": {
+    "multi_goose": 13,
+    "full_goose_good": 158,
+    "head_missing": 63,
+    "full_goose_mask_bad": 20,
+    "body_missing": 12,
+    "unclear": 12
+  },
+  "cnn_background_label_counts": {
+    "land": 147,
+    "water": 60,
+    "mixed": 16,
+    "sky": 20,
+    "snow": 31,
+    "unknown": 4
+  }
+}

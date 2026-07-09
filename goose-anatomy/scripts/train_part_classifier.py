@@ -17,7 +17,7 @@ from torchvision import transforms
 
 
 DEFAULT_BATCHES = ("data/masks_v2_pass100", "data/masks_v2_pass100_b", "data/masks_v2_pass100_c")
-DEFAULT_CROP_METADATA = "data/crops_v2_full/metadata.json"
+DEFAULT_CROP_METADATA = ("data/crops_v2_full/metadata.json", "data/crops_goosetype_photos/metadata.json")
 ANATOMY_LABELS = (
     "full_goose_good",
     "full_goose_mask_bad",
@@ -36,7 +36,7 @@ PART_LABELS = ("head", "body", "legs")
 def main() -> None:
     parser = argparse.ArgumentParser(description="Train a small CNN for goose anatomy, background, and part boxes.")
     parser.add_argument("--batch", action="append", default=None)
-    parser.add_argument("--crop-metadata", default=DEFAULT_CROP_METADATA)
+    parser.add_argument("--crop-metadata", action="append", default=None)
     parser.add_argument("--no-crops", action="store_true", help="Do not include labels saved against crop-only items.")
     parser.add_argument("--labels", default="labels/mask_labels.jsonl")
     parser.add_argument("--output", default="labels/goose_part_cnn.pt")
@@ -55,7 +55,7 @@ def main() -> None:
 
     rows = load_rows(
         [Path(path) for path in (args.batch or DEFAULT_BATCHES)],
-        crop_metadata=None if args.no_crops else Path(args.crop_metadata),
+        crop_metadata=[] if args.no_crops else [Path(path) for path in (args.crop_metadata or DEFAULT_CROP_METADATA)],
     )
     if args.checkpoint:
         checkpoint = torch.load(args.checkpoint, map_location=device, weights_only=False)
@@ -138,7 +138,7 @@ def load_labels(path: Path) -> dict[str, dict]:
     return latest
 
 
-def load_rows(batches: list[Path], crop_metadata: Path | None = None) -> dict[str, dict]:
+def load_rows(batches: list[Path], crop_metadata: list[Path] | None = None) -> dict[str, dict]:
     rows = {}
     crop_lookup = load_crop_lookup(crop_metadata)
     for batch in batches:
@@ -164,9 +164,11 @@ def load_rows(batches: list[Path], crop_metadata: Path | None = None) -> dict[st
                 crop["rejected_reason"] = rejected.get("reason")
                 crop["item_key"] = f"{batch_name}:rejected:{crop_id}"
                 rows[crop["item_key"]] = crop
-    if crop_metadata and crop_metadata.exists():
-        batch_name = str(crop_metadata.parent)
-        for crop in crop_lookup.values():
+    for metadata_path in crop_metadata or []:
+        if not metadata_path.exists():
+            continue
+        batch_name = str(metadata_path.parent)
+        for crop in json.loads(metadata_path.read_text(encoding="utf-8")):
             item = dict(crop)
             item["batch"] = batch_name
             item["item_kind"] = "crop"
@@ -175,14 +177,15 @@ def load_rows(batches: list[Path], crop_metadata: Path | None = None) -> dict[st
     return rows
 
 
-def load_crop_lookup(path: Path | None) -> dict[str, dict]:
-    if path is None or not path.exists():
-        return {}
-    return {
-        row.get("id"): row
-        for row in json.loads(path.read_text(encoding="utf-8"))
-        if row.get("id")
-    }
+def load_crop_lookup(paths: list[Path] | None) -> dict[str, dict]:
+    lookup = {}
+    for path in paths or []:
+        if not path.exists():
+            continue
+        for row in json.loads(path.read_text(encoding="utf-8")):
+            if row.get("id"):
+                lookup.setdefault(row["id"], row)
+    return lookup
 
 
 def build_examples(rows: dict[str, dict], labels: dict[str, dict]) -> list[dict]:
