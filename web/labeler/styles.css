@@ -1,0 +1,366 @@
+:root {
+  color-scheme: light;
+  --ink: #172026;
+  --muted: #66727c;
+  --line: #d7dde2;
+  --panel: #f7f9fa;
+  --active: #1f6f8b;
+  --active-ink: #ffffff;
+  --warn: #9b5a16;
+  --bad: #9a3333;
+  --good: #28724f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: #eef2f4;
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+button,
+select,
+textarea {
+  font: inherit;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 72px;
+  padding: 12px 18px;
+  border-bottom: 1px solid var(--line);
+  background: #ffffff;
+}
+
+h1,
+h2,
+p,
+figure,
+dl {
+  margin: 0;
+}
+
+h1 {
+  font-size: 20px;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+h2 {
+  margin-bottom: 8px;
+  font-size: 13px;
+  line-height: 1.2;
+  color: var(--muted);
+  text-transform: uppercase;
+}
+
+#statusText {
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.toolbar,
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+button,
+select {
+  min-height: 36px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: #ffffff;
+  color: var(--ink);
+  padding: 0 12px;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:hover,
+select:hover {
+  border-color: #9dafbb;
+}
+
+button.active {
+  border-color: var(--active);
+  background: var(--active);
+  color: var(--active-ink);
+}
+
+.toolbar button {
+  width: 38px;
+  padding: 0;
+  font-size: 25px;
+  line-height: 1;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 380px;
+  min-height: calc(100vh - 72px);
+}
+
+.viewer {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1px;
+  background: var(--line);
+  min-width: 0;
+}
+
+figure {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) 34px;
+  min-width: 0;
+  min-height: calc(100vh - 72px);
+  background: #ffffff;
+}
+
+figure img {
+  align-self: center;
+  justify-self: center;
+  display: block;
+  width: min(96%, 560px);
+  height: min(78vh, 620px);
+  object-fit: contain;
+  image-rendering: auto;
+}
+
+figure img[data-missing="true"] {
+  width: min(88%, 480px);
+  opacity: 0.92;
+}
+
+.imageStack {
+  position: relative;
+  align-self: center;
+  justify-self: center;
+  display: grid;
+  place-items: center;
+  width: min(96%, 560px);
+  height: min(78vh, 620px);
+}
+
+.imageStack img {
+  width: 100%;
+  height: 100%;
+}
+
+#partCanvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  cursor: crosshair;
+}
+
+figcaption {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 18px;
+  border-left: 1px solid var(--line);
+  background: var(--panel);
+  overflow: auto;
+}
+
+.identity {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.identity strong {
+  font-size: 20px;
+}
+
+.identity span,
+.metadata dd {
+  color: var(--muted);
+}
+
+.meter {
+  display: grid;
+  gap: 7px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.meter div {
+  height: 8px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #dce3e7;
+}
+
+.meter span span,
+#progressBar {
+  display: block;
+  width: 0%;
+  height: 100%;
+  background: var(--active);
+}
+
+.controlGroup {
+  display: grid;
+  gap: 8px;
+}
+
+.buttonGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.buttonRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.partActions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.partButton[data-part="head"].active {
+  background: #1f6f8b;
+  border-color: #1f6f8b;
+}
+
+.partButton[data-part="body"].active {
+  background: #28724f;
+  border-color: #28724f;
+}
+
+.partButton[data-part="legs"].active {
+  background: #9b5a16;
+  border-color: #9b5a16;
+}
+
+.partButton.absent {
+  border-style: dashed;
+  color: #7a3333;
+  background: #fff7f7;
+}
+
+.labelButton {
+  justify-content: flex-start;
+  min-height: 42px;
+  text-align: left;
+  white-space: normal;
+}
+
+.labelButton[data-label="full_goose_good"].active,
+.labelButton[data-label="good_multi_goose"].active {
+  background: var(--good);
+  border-color: var(--good);
+}
+
+.labelButton[data-label="not_goose"].active,
+.labelButton[data-label="head_missing"].active,
+.labelButton[data-label="body_missing"].active {
+  background: var(--bad);
+  border-color: var(--bad);
+}
+
+.labelButton[data-label="partial_cutoff"].active,
+.labelButton[data-label="multi_goose"].active,
+.labelButton[data-label="full_goose_mask_bad"].active {
+  background: var(--warn);
+  border-color: var(--warn);
+}
+
+.issueButton.active {
+  background: var(--bad);
+  border-color: var(--bad);
+  color: #ffffff;
+}
+
+textarea {
+  width: 100%;
+  resize: vertical;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  padding: 10px;
+  color: var(--ink);
+  background: #ffffff;
+}
+
+#saveButton {
+  flex: 1;
+  border-color: var(--active);
+  background: var(--active);
+  color: #ffffff;
+}
+
+#skipButton {
+  flex: 1;
+}
+
+.metadata {
+  display: grid;
+  gap: 10px;
+  padding-top: 4px;
+  font-size: 13px;
+}
+
+.metadata div {
+  display: grid;
+  gap: 3px;
+  padding-top: 10px;
+  border-top: 1px solid var(--line);
+}
+
+.metadata dt {
+  font-weight: 700;
+}
+
+.metadata dd {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 960px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .viewer {
+    grid-template-columns: 1fr;
+  }
+
+  figure {
+    min-height: 38vh;
+  }
+
+  figure img {
+    height: 32vh;
+  }
+
+  .panel {
+    border-left: 0;
+    border-top: 1px solid var(--line);
+  }
+}

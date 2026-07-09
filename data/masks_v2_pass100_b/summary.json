@@ -1,0 +1,55 @@
+{
+  "schema": "goosetype-crop-masks-v2-summary",
+  "source_metadata": "data/crops_v2_full/metadata.json",
+  "input_records": 100,
+  "skip_items": 100,
+  "accepted": 100,
+  "rejected": 0,
+  "statuses": [
+    "pass"
+  ],
+  "output": "data/masks_v2_pass100_b",
+  "mask_review_status_counts": {
+    "pass": 80,
+    "review": 20
+  },
+  "mask_review_reason_counts": {
+    "tiny_head_or_neck_candidate": 12,
+    "jagged_or_shredded_mask": 1,
+    "many_detached_or_neighbor_shapes": 5,
+    "overfilled_blob_mask": 1,
+    "mask_touches_crop_edge": 1
+  },
+  "mask_anatomy_status_counts": {
+    "pass": 83,
+    "review": 17
+  },
+  "mask_anatomy_reason_counts": {
+    "tiny_head_or_neck_candidate": 12,
+    "many_detached_or_neighbor_shapes": 5
+  },
+  "background_label_counts": {
+    "mixed": 6,
+    "land": 41,
+    "water": 32,
+    "sky": 21
+  },
+  "label_model_status_counts": {
+    "review": 54,
+    "pass": 46
+  },
+  "cnn_anatomy_label_counts": {
+    "head_missing": 24,
+    "full_goose_good": 63,
+    "unclear": 6,
+    "full_goose_mask_bad": 6,
+    "multi_goose": 1
+  },
+  "cnn_background_label_counts": {
+    "sky": 47,
+    "land": 39,
+    "water": 4,
+    "mixed": 7,
+    "unknown": 3
+  }
+}

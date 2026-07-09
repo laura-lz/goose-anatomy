@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Goose Anatomy Labeler</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <h1>Goose Anatomy Labeler</h1>
+        <p id="statusText">Loading...</p>
+      </div>
+      <div class="toolbar">
+        <button id="prevButton" type="button" title="Previous">‹</button>
+        <button id="nextButton" type="button" title="Next">›</button>
+        <select id="queueSelect" title="Queue">
+          <option value="unlabeled">Unlabeled</option>
+          <option value="review">Auto Review</option>
+          <option value="model-review">Model Review</option>
+          <option value="masked">Masked</option>
+          <option value="mask-rejects">Mask Rejects</option>
+          <option value="crop-review">Crop Review</option>
+          <option value="crop-reject">Crop Reject</option>
+          <option value="crops">All Crops</option>
+          <option value="all">All</option>
+          <option value="labeled">Labeled</option>
+        </select>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="viewer" aria-label="Mask preview">
+        <figure>
+          <div class="imageStack">
+            <img id="cropImage" alt="Crop">
+            <canvas id="partCanvas" aria-label="Part boxes"></canvas>
+          </div>
+          <figcaption>Crop</figcaption>
+        </figure>
+        <figure>
+          <img id="cutoutImage" alt="Cutout">
+          <figcaption>Cutout</figcaption>
+        </figure>
+        <figure>
+          <img id="silhouetteImage" alt="Silhouette">
+          <figcaption>Silhouette</figcaption>
+        </figure>
+      </section>
+
+      <aside class="panel">
+        <div class="identity">
+          <strong id="itemId">-</strong>
+          <span id="itemBatch">-</span>
+        </div>
+
+        <div class="meter">
+          <span id="progressText">0 / 0</span>
+          <div><span id="progressBar"></span></div>
+        </div>
+
+        <section class="controlGroup">
+          <h2>Anatomy</h2>
+          <div id="anatomyButtons" class="buttonGrid"></div>
+        </section>
+
+        <section class="controlGroup">
+          <h2>Background</h2>
+          <div id="backgroundButtons" class="buttonRow"></div>
+        </section>
+
+        <section class="controlGroup">
+          <h2>Mask Issues</h2>
+          <div id="maskIssueButtons" class="buttonRow"></div>
+        </section>
+
+        <section class="controlGroup">
+          <h2>Part Boxes</h2>
+          <div id="partButtons" class="buttonRow"></div>
+          <div class="partActions">
+            <button id="useCnnBoxesButton" type="button">Use CNN Boxes</button>
+            <button id="absentPartButton" type="button">No Part</button>
+            <button id="clearPartButton" type="button">Clear Part</button>
+            <button id="clearBoxesButton" type="button">Clear Boxes</button>
+          </div>
+        </section>
+
+        <section class="controlGroup">
+          <h2>Notes</h2>
+          <textarea id="notesInput" rows="4" spellcheck="true"></textarea>
+        </section>
+
+        <div class="actions">
+          <button id="saveButton" type="button">Save</button>
+          <button id="skipButton" type="button">Skip</button>
+        </div>
+
+        <dl class="metadata">
+          <div>
+            <dt>Auto Status</dt>
+            <dd id="autoStatus">-</dd>
+          </div>
+          <div>
+            <dt>Auto Reasons</dt>
+            <dd id="autoReasons">-</dd>
+          </div>
+          <div>
+            <dt>Scores</dt>
+            <dd id="scoreText">-</dd>
+          </div>
+          <div>
+            <dt>Source</dt>
+            <dd id="sourceText">-</dd>
+          </div>
+        </dl>
+      </aside>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
