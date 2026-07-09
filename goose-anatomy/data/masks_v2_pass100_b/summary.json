@@ -35,21 +35,22 @@
     "sky": 21
   },
   "label_model_status_counts": {
-    "review": 54,
-    "pass": 46
+    "pass": 51,
+    "review": 49
   },
   "cnn_anatomy_label_counts": {
-    "head_missing": 24,
-    "full_goose_good": 63,
-    "unclear": 6,
-    "full_goose_mask_bad": 6,
-    "multi_goose": 1
+    "full_goose_good": 76,
+    "full_goose_mask_bad": 10,
+    "good_multi_goose": 2,
+    "multi_goose": 5,
+    "head_missing": 4,
+    "body_missing": 3
   },
   "cnn_background_label_counts": {
-    "sky": 47,
+    "sky": 46,
+    "unknown": 1,
     "land": 39,
-    "water": 4,
-    "mixed": 7,
-    "unknown": 3
+    "water": 12,
+    "mixed": 2
   }
 }

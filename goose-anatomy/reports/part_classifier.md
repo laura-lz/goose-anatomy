@@ -3,21 +3,21 @@
 A compact CNN trained from manual anatomy labels and head/body/legs boxes.
 
 - Train examples: 233
-- Validation examples: 66
+- Validation examples: 67
 - Image size: 128
-- Anatomy labels: {'head_missing': 52, 'multi_goose': 21, 'full_goose_mask_bad': 50, 'full_goose_good': 136, 'unclear': 11, 'body_missing': 23, 'partial_cutoff': 4, 'not_goose': 2}
-- Background labels: {'land': 102, 'snow': 1, 'unknown': 17, 'water': 32, 'mixed': 43, 'sky': 104}
-- Part box counts: {'head': 293, 'body': 293, 'legs': 133}
+- Anatomy labels: {'head_missing': 52, 'good_multi_goose': 15, 'full_goose_mask_bad': 50, 'full_goose_good': 130, 'unclear': 12, 'body_missing': 22, 'partial_cutoff': 4, 'multi_goose': 13, 'not_goose': 2}
+- Background labels: {'land': 97, 'snow': 7, 'unknown': 16, 'water': 32, 'mixed': 43, 'sky': 105}
+- Part box counts: {'head': 292, 'body': 296, 'legs': 147}
 
 ## Validation
 
-- `anatomy_accuracy`: 0.303
-- `background_accuracy`: 0.6515
-- `part_presence_precision`: 0.9157
-- `part_presence_recall`: 0.9744
-- `part_presence_f1`: 0.9441
-- `mean_box_iou`: 0.3903
-- `val_examples`: 66
+- `anatomy_accuracy`: 0.4627
+- `background_accuracy`: 0.5672
+- `part_presence_precision`: 0.9034
+- `part_presence_recall`: 1.0
+- `part_presence_f1`: 0.9493
+- `mean_box_iou`: 0.3913
+- `val_examples`: 67
 
 ## Outputs
 
