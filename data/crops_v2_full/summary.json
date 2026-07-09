@@ -10,5 +10,22 @@
     "a goose bird",
     "a gosling"
   ],
-  "output": "data/crops_v2_full"
+  "output": "data/crops_v2_full",
+  "cnn_anatomy_label_counts": {
+    "full_goose_mask_bad": 613,
+    "unclear": 191,
+    "full_goose_good": 1120,
+    "body_missing": 92,
+    "multi_goose": 39,
+    "head_missing": 126,
+    "good_multi_goose": 22
+  },
+  "cnn_background_label_counts": {
+    "land": 707,
+    "unknown": 334,
+    "mixed": 191,
+    "water": 100,
+    "sky": 835,
+    "snow": 36
+  }
 }

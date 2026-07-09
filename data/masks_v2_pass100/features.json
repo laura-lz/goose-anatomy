@@ -372,32 +372,32 @@
     "label_model_status": "pass",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "full_goose_good",
-    "cnn_anatomy_confidence": 0.5073,
+    "cnn_anatomy_confidence": 0.6454,
     "cnn_background_label": "land",
-    "cnn_background_confidence": 0.9965,
+    "cnn_background_confidence": 0.8143,
     "cnn_part_presence": {
-      "head": 0.9958,
-      "body": 0.9982,
-      "legs": 0.9501
+      "head": 0.9968,
+      "body": 0.9996,
+      "legs": 0.97
     },
     "cnn_part_boxes": {
       "head": [
-        95,
-        57,
-        104,
-        126
+        101,
+        92,
+        85,
+        147
       ],
       "body": [
-        57,
-        100,
-        219,
-        237
+        65,
+        139,
+        192,
+        204
       ],
       "legs": [
-        118,
-        327,
-        112,
-        111
+        108,
+        308,
+        109,
+        128
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -775,32 +775,32 @@
     "label_model_status": "pass",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "full_goose_good",
-    "cnn_anatomy_confidence": 0.4529,
+    "cnn_anatomy_confidence": 0.718,
     "cnn_background_label": "land",
-    "cnn_background_confidence": 0.9476,
+    "cnn_background_confidence": 0.7326,
     "cnn_part_presence": {
-      "head": 0.9986,
-      "body": 0.9997,
-      "legs": 0.9571
+      "head": 0.9971,
+      "body": 0.9999,
+      "legs": 0.9851
     },
     "cnn_part_boxes": {
       "head": [
-        86,
-        26,
-        119,
-        131
+        141,
+        77,
+        90,
+        142
       ],
       "body": [
-        34,
-        65,
-        272,
-        242
+        52,
+        98,
+        206,
+        171
       ],
       "legs": [
-        120,
-        288,
-        127,
-        86
+        117,
+        267,
+        119,
+        85
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -1177,33 +1177,33 @@
     "label_model_good_probability": 1.0,
     "label_model_status": "pass",
     "label_model_threshold": 0.5,
-    "cnn_anatomy_label": "head_missing",
-    "cnn_anatomy_confidence": 0.5069,
+    "cnn_anatomy_label": "full_goose_good",
+    "cnn_anatomy_confidence": 0.6378,
     "cnn_background_label": "land",
-    "cnn_background_confidence": 0.8934,
+    "cnn_background_confidence": 0.7043,
     "cnn_part_presence": {
-      "head": 0.9988,
-      "body": 0.9998,
-      "legs": 0.9511
+      "head": 0.9946,
+      "body": 0.9997,
+      "legs": 0.9827
     },
     "cnn_part_boxes": {
       "head": [
-        72,
-        24,
-        111,
-        143
+        128,
+        90,
+        76,
+        141
       ],
       "body": [
-        27,
-        66,
-        250,
-        276
+        51,
+        102,
+        179,
+        182
       ],
       "legs": [
-        105,
-        308,
-        114,
-        89
+        109,
+        280,
+        101,
+        87
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -1583,32 +1583,32 @@
     "label_model_good_probability": 0.0,
     "label_model_status": "review",
     "label_model_threshold": 0.5,
-    "cnn_anatomy_label": "head_missing",
-    "cnn_anatomy_confidence": 0.5963,
+    "cnn_anatomy_label": "multi_goose",
+    "cnn_anatomy_confidence": 0.2486,
     "cnn_background_label": "land",
-    "cnn_background_confidence": 0.844,
+    "cnn_background_confidence": 0.7735,
     "cnn_part_presence": {
-      "head": 0.9956,
-      "body": 0.9985,
-      "legs": 0.7597
+      "head": 0.9795,
+      "body": 0.9884,
+      "legs": 0.9339
     },
     "cnn_part_boxes": {
       "head": [
-        38,
-        10,
-        46,
-        63
+        50,
+        35,
+        29,
+        51
       ],
       "body": [
-        14,
-        42,
-        114,
-        104
+        31,
+        53,
+        79,
+        64
       ],
       "legs": [
-        43,
-        123,
-        46,
+        51,
+        110,
+        37,
         37
       ]
     },
@@ -1986,33 +1986,33 @@
     "label_model_good_probability": 0.0,
     "label_model_status": "review",
     "label_model_threshold": 0.5,
-    "cnn_anatomy_label": "head_missing",
-    "cnn_anatomy_confidence": 0.5723,
+    "cnn_anatomy_label": "multi_goose",
+    "cnn_anatomy_confidence": 0.2976,
     "cnn_background_label": "land",
-    "cnn_background_confidence": 0.8329,
+    "cnn_background_confidence": 0.8513,
     "cnn_part_presence": {
-      "head": 0.9895,
-      "body": 0.9955,
-      "legs": 0.7257
+      "head": 0.9861,
+      "body": 0.989,
+      "legs": 0.9405
     },
     "cnn_part_boxes": {
       "head": [
-        47,
-        13,
-        47,
-        62
+        55,
+        28,
+        39,
+        58
       ],
       "body": [
-        18,
-        46,
-        125,
-        102
+        29,
+        51,
+        104,
+        75
       ],
       "legs": [
-        51,
-        125,
-        48,
-        35
+        57,
+        117,
+        45,
+        40
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -2388,33 +2388,33 @@
     "label_model_good_probability": 0.0,
     "label_model_status": "review",
     "label_model_threshold": 0.5,
-    "cnn_anatomy_label": "head_missing",
-    "cnn_anatomy_confidence": 0.343,
+    "cnn_anatomy_label": "multi_goose",
+    "cnn_anatomy_confidence": 0.2536,
     "cnn_background_label": "land",
-    "cnn_background_confidence": 0.9604,
+    "cnn_background_confidence": 0.7224,
     "cnn_part_presence": {
-      "head": 0.9876,
-      "body": 0.9926,
-      "legs": 0.8748
+      "head": 0.9828,
+      "body": 0.9884,
+      "legs": 0.8958
     },
     "cnn_part_boxes": {
       "head": [
-        36,
-        21,
-        28,
-        49
+        37,
+        35,
+        23,
+        50
       ],
       "body": [
-        20,
-        44,
-        73,
-        83
+        25,
+        56,
+        62,
+        66
       ],
       "legs": [
-        41,
-        114,
-        27,
-        38
+        39,
+        111,
+        30,
+        40
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -2791,33 +2791,33 @@
     "label_model_good_probability": 0.0,
     "label_model_status": "review",
     "label_model_threshold": 0.5,
-    "cnn_anatomy_label": "head_missing",
-    "cnn_anatomy_confidence": 0.7335,
-    "cnn_background_label": "mixed",
-    "cnn_background_confidence": 0.7834,
+    "cnn_anatomy_label": "multi_goose",
+    "cnn_anatomy_confidence": 0.2315,
+    "cnn_background_label": "land",
+    "cnn_background_confidence": 0.7796,
     "cnn_part_presence": {
-      "head": 0.9996,
-      "body": 0.9999,
-      "legs": 0.56
+      "head": 0.9854,
+      "body": 0.9917,
+      "legs": 0.9385
     },
     "cnn_part_boxes": {
       "head": [
-        63,
-        9,
-        156,
-        133
+        125,
+        59,
+        83,
+        104
       ],
       "body": [
-        15,
-        52,
-        329,
-        252
+        69,
+        96,
+        219,
+        131
       ],
       "legs": [
-        86,
-        251,
-        180,
-        64
+        123,
+        213,
+        105,
+        71
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -3194,33 +3194,33 @@
     "label_model_good_probability": 1.0,
     "label_model_status": "pass",
     "label_model_threshold": 0.5,
-    "cnn_anatomy_label": "head_missing",
-    "cnn_anatomy_confidence": 0.795,
+    "cnn_anatomy_label": "full_goose_good",
+    "cnn_anatomy_confidence": 0.2443,
     "cnn_background_label": "land",
-    "cnn_background_confidence": 0.5244,
+    "cnn_background_confidence": 0.7218,
     "cnn_part_presence": {
-      "head": 0.9995,
-      "body": 0.9999,
-      "legs": 0.7752
+      "head": 0.9888,
+      "body": 0.9928,
+      "legs": 0.9031
     },
     "cnn_part_boxes": {
       "head": [
-        32,
-        5,
-        70,
-        72
+        52,
+        33,
+        39,
+        56
       ],
       "body": [
-        8,
-        33,
-        151,
-        135
+        34,
+        56,
+        102,
+        75
       ],
       "legs": [
-        46,
-        140,
-        73,
-        35
+        57,
+        117,
+        51,
+        44
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -3603,33 +3603,33 @@
     "label_model_good_probability": 1.0,
     "label_model_status": "pass",
     "label_model_threshold": 0.5,
-    "cnn_anatomy_label": "head_missing",
-    "cnn_anatomy_confidence": 0.6358,
+    "cnn_anatomy_label": "full_goose_mask_bad",
+    "cnn_anatomy_confidence": 0.3348,
     "cnn_background_label": "land",
-    "cnn_background_confidence": 0.7436,
+    "cnn_background_confidence": 0.8537,
     "cnn_part_presence": {
-      "head": 0.995,
-      "body": 0.9985,
-      "legs": 0.6453
+      "head": 0.9804,
+      "body": 0.9752,
+      "legs": 0.9096
     },
     "cnn_part_boxes": {
       "head": [
-        47,
-        14,
-        61,
-        90
+        65,
+        34,
+        44,
+        80
       ],
       "body": [
-        15,
-        60,
-        147,
-        152
+        30,
+        67,
+        121,
+        109
       ],
       "legs": [
+        64,
+        163,
         49,
-        178,
-        66,
-        48
+        53
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -4006,33 +4006,33 @@
     "label_model_good_probability": 0.0,
     "label_model_status": "review",
     "label_model_threshold": 0.5,
-    "cnn_anatomy_label": "head_missing",
-    "cnn_anatomy_confidence": 0.4807,
+    "cnn_anatomy_label": "full_goose_mask_bad",
+    "cnn_anatomy_confidence": 0.4626,
     "cnn_background_label": "land",
-    "cnn_background_confidence": 0.8147,
+    "cnn_background_confidence": 0.8274,
     "cnn_part_presence": {
-      "head": 0.9871,
-      "body": 0.993,
-      "legs": 0.6511
+      "head": 0.949,
+      "body": 0.8902,
+      "legs": 0.7758
     },
     "cnn_part_boxes": {
       "head": [
-        41,
-        17,
-        40,
-        67
+        58,
+        27,
+        30,
+        61
       ],
       "body": [
-        16,
-        55,
-        103,
-        111
+        20,
+        53,
+        99,
+        98
       ],
       "legs": [
-        40,
-        141,
-        44,
-        40
+        50,
+        138,
+        36,
+        39
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -4410,36 +4410,36 @@
       "sky": 0.016,
       "water": 0.0083
     },
-    "label_model_good_probability": 0.0,
-    "label_model_status": "review",
+    "label_model_good_probability": 1.0,
+    "label_model_status": "pass",
     "label_model_threshold": 0.5,
-    "cnn_anatomy_label": "head_missing",
-    "cnn_anatomy_confidence": 0.4711,
+    "cnn_anatomy_label": "full_goose_good",
+    "cnn_anatomy_confidence": 0.3456,
     "cnn_background_label": "land",
-    "cnn_background_confidence": 0.9384,
+    "cnn_background_confidence": 0.883,
     "cnn_part_presence": {
-      "head": 0.9939,
-      "body": 0.9973,
-      "legs": 0.8501
+      "head": 0.9957,
+      "body": 0.9993,
+      "legs": 0.9864
     },
     "cnn_part_boxes": {
       "head": [
-        127,
-        29,
-        133,
-        127
+        139,
+        62,
+        115,
+        131
       ],
       "body": [
-        53,
-        89,
-        332,
-        219
+        71,
+        92,
+        282,
+        177
       ],
       "legs": [
         142,
-        267,
-        135,
-        82
+        251,
+        147,
+        98
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -4819,32 +4819,32 @@
     "label_model_status": "review",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "full_goose_mask_bad",
-    "cnn_anatomy_confidence": 0.687,
+    "cnn_anatomy_confidence": 0.2987,
     "cnn_background_label": "land",
-    "cnn_background_confidence": 0.8801,
+    "cnn_background_confidence": 0.7804,
     "cnn_part_presence": {
-      "head": 0.7935,
-      "body": 0.7847,
-      "legs": 0.678
+      "head": 0.961,
+      "body": 0.9673,
+      "legs": 0.8803
     },
     "cnn_part_boxes": {
       "head": [
-        24,
-        13,
-        31,
-        38
+        39,
+        22,
+        19,
+        34
       ],
       "body": [
-        10,
-        24,
-        77,
-        71
+        18,
+        31,
+        58,
+        54
       ],
       "legs": [
-        39,
-        84,
-        22,
-        19
+        35,
+        78,
+        24,
+        24
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -5232,32 +5232,32 @@
     "label_model_status": "review",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "full_goose_mask_bad",
-    "cnn_anatomy_confidence": 0.5061,
+    "cnn_anatomy_confidence": 0.2578,
     "cnn_background_label": "land",
-    "cnn_background_confidence": 0.9777,
+    "cnn_background_confidence": 0.5903,
     "cnn_part_presence": {
-      "head": 0.9692,
-      "body": 0.9788,
-      "legs": 0.9073
+      "head": 0.9312,
+      "body": 0.9403,
+      "legs": 0.8036
     },
     "cnn_part_boxes": {
       "head": [
-        32,
-        11,
-        34,
-        26
+        47,
+        21,
+        20,
+        25
       ],
       "body": [
-        17,
-        19,
-        79,
-        52
+        23,
+        27,
+        63,
+        40
       ],
       "legs": [
-        45,
-        66,
-        29,
-        18
+        41,
+        62,
+        27,
+        15
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -5634,33 +5634,33 @@
     "label_model_good_probability": 1.0,
     "label_model_status": "pass",
     "label_model_threshold": 0.5,
-    "cnn_anatomy_label": "full_goose_mask_bad",
-    "cnn_anatomy_confidence": 0.3399,
+    "cnn_anatomy_label": "full_goose_good",
+    "cnn_anatomy_confidence": 0.4013,
     "cnn_background_label": "land",
-    "cnn_background_confidence": 0.9949,
+    "cnn_background_confidence": 0.8333,
     "cnn_part_presence": {
-      "head": 0.9928,
-      "body": 0.9956,
-      "legs": 0.9564
+      "head": 0.9954,
+      "body": 0.9988,
+      "legs": 0.9677
     },
     "cnn_part_boxes": {
       "head": [
         39,
-        16,
-        44,
-        41
+        29,
+        34,
+        50
       ],
       "body": [
-        21,
-        31,
-        97,
-        86
+        26,
+        45,
+        84,
+        69
       ],
       "legs": [
-        53,
-        111,
-        40,
-        35
+        43,
+        104,
+        47,
+        42
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -6037,33 +6037,33 @@
     "label_model_good_probability": 0.0,
     "label_model_status": "review",
     "label_model_threshold": 0.5,
-    "cnn_anatomy_label": "head_missing",
-    "cnn_anatomy_confidence": 0.5009,
+    "cnn_anatomy_label": "full_goose_good",
+    "cnn_anatomy_confidence": 0.3582,
     "cnn_background_label": "land",
-    "cnn_background_confidence": 0.9156,
+    "cnn_background_confidence": 0.6473,
     "cnn_part_presence": {
-      "head": 0.9962,
-      "body": 0.9988,
-      "legs": 0.9314
+      "head": 0.9834,
+      "body": 0.996,
+      "legs": 0.9398
     },
     "cnn_part_boxes": {
       "head": [
-        52,
-        15,
-        60,
-        65
+        78,
+        40,
+        42,
+        64
       ],
       "body": [
-        23,
-        38,
-        146,
-        120
+        32,
+        47,
+        116,
+        97
       ],
       "legs": [
-        70,
-        142,
-        59,
-        42
+        64,
+        134,
+        60,
+        37
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -6440,33 +6440,33 @@
     "label_model_good_probability": 0.0,
     "label_model_status": "review",
     "label_model_threshold": 0.5,
-    "cnn_anatomy_label": "head_missing",
-    "cnn_anatomy_confidence": 0.7635,
-    "cnn_background_label": "mixed",
-    "cnn_background_confidence": 0.5795,
+    "cnn_anatomy_label": "full_goose_mask_bad",
+    "cnn_anatomy_confidence": 0.2996,
+    "cnn_background_label": "land",
+    "cnn_background_confidence": 0.7737,
     "cnn_part_presence": {
-      "head": 0.9981,
-      "body": 0.9996,
-      "legs": 0.3835
+      "head": 0.965,
+      "body": 0.9473,
+      "legs": 0.8437
     },
     "cnn_part_boxes": {
       "head": [
-        37,
-        6,
-        63,
-        76
+        64,
+        30,
+        33,
+        56
       ],
       "body": [
-        7,
-        43,
-        149,
-        125
+        33,
+        57,
+        103,
+        71
       ],
       "legs": [
+        63,
+        118,
         39,
-        139,
-        68,
-        35
+        38
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -6843,33 +6843,33 @@
     "label_model_good_probability": 0.0,
     "label_model_status": "review",
     "label_model_threshold": 0.5,
-    "cnn_anatomy_label": "head_missing",
-    "cnn_anatomy_confidence": 0.2443,
+    "cnn_anatomy_label": "multi_goose",
+    "cnn_anatomy_confidence": 0.381,
     "cnn_background_label": "land",
-    "cnn_background_confidence": 0.8652,
+    "cnn_background_confidence": 0.8419,
     "cnn_part_presence": {
-      "head": 0.968,
-      "body": 0.9728,
-      "legs": 0.682
+      "head": 0.9928,
+      "body": 0.9957,
+      "legs": 0.9522
     },
     "cnn_part_boxes": {
       "head": [
-        47,
-        29,
+        41,
         30,
-        52
+        31,
+        63
       ],
       "body": [
-        25,
-        57,
+        26,
+        59,
         86,
-        86
+        78
       ],
       "legs": [
-        43,
-        128,
-        38,
-        35
+        46,
+        126,
+        40,
+        47
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -7246,27 +7246,33 @@
     "label_model_good_probability": 0.0,
     "label_model_status": "review",
     "label_model_threshold": 0.5,
-    "cnn_anatomy_label": "head_missing",
-    "cnn_anatomy_confidence": 0.8234,
-    "cnn_background_label": "mixed",
-    "cnn_background_confidence": 0.8314,
+    "cnn_anatomy_label": "full_goose_mask_bad",
+    "cnn_anatomy_confidence": 0.3492,
+    "cnn_background_label": "land",
+    "cnn_background_confidence": 0.8135,
     "cnn_part_presence": {
-      "head": 0.9996,
-      "body": 0.9999,
-      "legs": 0.2262
+      "head": 0.9726,
+      "body": 0.9546,
+      "legs": 0.8589
     },
     "cnn_part_boxes": {
       "head": [
-        27,
-        2,
-        68,
-        72
+        58,
+        22,
+        34,
+        51
       ],
       "body": [
-        3,
-        30,
-        145,
-        120
+        26,
+        47,
+        104,
+        66
+      ],
+      "legs": [
+        57,
+        105,
+        39,
+        33
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -7643,27 +7649,33 @@
     "label_model_good_probability": 0.0,
     "label_model_status": "review",
     "label_model_threshold": 0.5,
-    "cnn_anatomy_label": "head_missing",
-    "cnn_anatomy_confidence": 0.8342,
-    "cnn_background_label": "mixed",
-    "cnn_background_confidence": 0.8495,
+    "cnn_anatomy_label": "multi_goose",
+    "cnn_anatomy_confidence": 0.3033,
+    "cnn_background_label": "land",
+    "cnn_background_confidence": 0.8029,
     "cnn_part_presence": {
-      "head": 0.9998,
-      "body": 1.0,
-      "legs": 0.3301
+      "head": 0.982,
+      "body": 0.9821,
+      "legs": 0.9036
     },
     "cnn_part_boxes": {
       "head": [
-        23,
-        2,
-        66,
-        71
+        48,
+        26,
+        32,
+        48
       ],
       "body": [
-        3,
-        26,
-        134,
-        124
+        28,
+        49,
+        89,
+        61
+      ],
+      "legs": [
+        51,
+        102,
+        38,
+        35
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -8044,33 +8056,33 @@
     "label_model_good_probability": 0.0,
     "label_model_status": "review",
     "label_model_threshold": 0.5,
-    "cnn_anatomy_label": "head_missing",
-    "cnn_anatomy_confidence": 0.6298,
-    "cnn_background_label": "mixed",
-    "cnn_background_confidence": 0.6189,
+    "cnn_anatomy_label": "full_goose_mask_bad",
+    "cnn_anatomy_confidence": 0.3584,
+    "cnn_background_label": "land",
+    "cnn_background_confidence": 0.7774,
     "cnn_part_presence": {
-      "head": 0.9953,
-      "body": 0.9987,
-      "legs": 0.4934
+      "head": 0.969,
+      "body": 0.9593,
+      "legs": 0.8703
     },
     "cnn_part_boxes": {
       "head": [
-        46,
-        12,
-        59,
-        70
+        67,
+        31,
+        37,
+        55
       ],
       "body": [
-        15,
-        44,
-        145,
-        118
+        33,
+        56,
+        112,
+        74
       ],
       "legs": [
-        48,
-        131,
-        71,
-        38
+        65,
+        120,
+        46,
+        40
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -8446,33 +8458,33 @@
     "label_model_good_probability": 0.0,
     "label_model_status": "review",
     "label_model_threshold": 0.5,
-    "cnn_anatomy_label": "head_missing",
-    "cnn_anatomy_confidence": 0.4434,
+    "cnn_anatomy_label": "full_goose_good",
+    "cnn_anatomy_confidence": 0.6238,
     "cnn_background_label": "land",
-    "cnn_background_confidence": 0.9745,
+    "cnn_background_confidence": 0.7839,
     "cnn_part_presence": {
-      "head": 0.9987,
-      "body": 0.9997,
-      "legs": 0.9701
+      "head": 0.9963,
+      "body": 0.9999,
+      "legs": 0.9926
     },
     "cnn_part_boxes": {
       "head": [
-        43,
-        13,
-        63,
-        69
+        80,
+        47,
+        44,
+        77
       ],
       "body": [
-        18,
-        34,
-        141,
-        140
+        26,
+        44,
+        110,
+        109
       ],
       "legs": [
-        64,
-        162,
-        62,
-        48
+        65,
+        151,
+        60,
+        50
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -8849,33 +8861,33 @@
     "label_model_good_probability": 1.0,
     "label_model_status": "pass",
     "label_model_threshold": 0.5,
-    "cnn_anatomy_label": "head_missing",
-    "cnn_anatomy_confidence": 0.5752,
+    "cnn_anatomy_label": "full_goose_good",
+    "cnn_anatomy_confidence": 0.7509,
     "cnn_background_label": "land",
-    "cnn_background_confidence": 0.9469,
+    "cnn_background_confidence": 0.8918,
     "cnn_part_presence": {
-      "head": 0.9991,
-      "body": 0.9998,
-      "legs": 0.9497
+      "head": 0.9987,
+      "body": 0.9999,
+      "legs": 0.9903
     },
     "cnn_part_boxes": {
       "head": [
-        79,
-        19,
-        119,
-        135
+        102,
+        73,
+        96,
+        133
       ],
       "body": [
-        29,
-        66,
-        274,
-        262
+        58,
+        110,
+        204,
+        172
       ],
       "legs": [
-        112,
-        288,
-        118,
-        89
+        105,
+        263,
+        124,
+        110
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -9251,32 +9263,32 @@
     "label_model_status": "pass",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "full_goose_good",
-    "cnn_anatomy_confidence": 0.4073,
+    "cnn_anatomy_confidence": 0.6234,
     "cnn_background_label": "land",
-    "cnn_background_confidence": 0.9117,
+    "cnn_background_confidence": 0.6009,
     "cnn_part_presence": {
-      "head": 0.9841,
-      "body": 0.9944,
-      "legs": 0.9054
+      "head": 0.992,
+      "body": 0.999,
+      "legs": 0.9497
     },
     "cnn_part_boxes": {
       "head": [
-        43,
-        24,
-        45,
-        50
+        58,
+        40,
+        35,
+        51
       ],
       "body": [
-        21,
-        36,
-        103,
-        91
+        27,
+        47,
+        84,
+        72
       ],
       "legs": [
-        54,
-        121,
-        52,
-        33
+        50,
+        113,
+        47,
+        35
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -9653,33 +9665,33 @@
     "label_model_good_probability": 0.0,
     "label_model_status": "review",
     "label_model_threshold": 0.5,
-    "cnn_anatomy_label": "full_goose_mask_bad",
-    "cnn_anatomy_confidence": 0.2522,
+    "cnn_anatomy_label": "full_goose_good",
+    "cnn_anatomy_confidence": 0.5951,
     "cnn_background_label": "land",
-    "cnn_background_confidence": 0.5169,
+    "cnn_background_confidence": 0.5498,
     "cnn_part_presence": {
-      "head": 0.9237,
-      "body": 0.9246,
-      "legs": 0.3797
+      "head": 0.9979,
+      "body": 0.9993,
+      "legs": 0.9121
     },
     "cnn_part_boxes": {
       "head": [
-        181,
-        84,
-        108,
-        118
+        132,
+        59,
+        128,
+        153
       ],
       "body": [
-        95,
-        149,
-        314,
-        188
+        92,
+        126,
+        329,
+        213
       ],
       "legs": [
-        149,
-        301,
-        157,
-        69
+        165,
+        288,
+        172,
+        119
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -10061,26 +10073,32 @@
     "label_model_status": "pass",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "head_missing",
-    "cnn_anatomy_confidence": 0.5719,
-    "cnn_background_label": "mixed",
-    "cnn_background_confidence": 0.6902,
+    "cnn_anatomy_confidence": 0.4862,
+    "cnn_background_label": "land",
+    "cnn_background_confidence": 0.4659,
     "cnn_part_presence": {
-      "head": 0.9977,
-      "body": 0.9992,
-      "legs": 0.2126
+      "head": 0.986,
+      "body": 0.9877,
+      "legs": 0.5726
     },
     "cnn_part_boxes": {
       "head": [
-        40,
-        9,
-        69,
-        54
+        62,
+        19,
+        55,
+        50
       ],
       "body": [
-        17,
-        24,
-        160,
-        102
+        29,
+        33,
+        132,
+        77
+      ],
+      "legs": [
+        61,
+        98,
+        52,
+        24
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -10461,27 +10479,33 @@
     "label_model_good_probability": 0.0,
     "label_model_status": "review",
     "label_model_threshold": 0.5,
-    "cnn_anatomy_label": "head_missing",
-    "cnn_anatomy_confidence": 0.7809,
-    "cnn_background_label": "mixed",
-    "cnn_background_confidence": 0.9016,
+    "cnn_anatomy_label": "full_goose_good",
+    "cnn_anatomy_confidence": 0.2538,
+    "cnn_background_label": "land",
+    "cnn_background_confidence": 0.5294,
     "cnn_part_presence": {
-      "head": 0.9997,
-      "body": 1.0,
-      "legs": 0.1462
+      "head": 0.9784,
+      "body": 0.9809,
+      "legs": 0.7711
     },
     "cnn_part_boxes": {
       "head": [
-        20,
-        1,
-        63,
-        41
+        48,
+        16,
+        31,
+        28
       ],
       "body": [
-        3,
-        13,
-        129,
-        73
+        28,
+        27,
+        79,
+        37
+      ],
+      "legs": [
+        48,
+        58,
+        36,
+        16
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -10860,26 +10884,26 @@
     "label_model_status": "pass",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "full_goose_good",
-    "cnn_anatomy_confidence": 0.7389,
+    "cnn_anatomy_confidence": 0.5401,
     "cnn_background_label": "sky",
-    "cnn_background_confidence": 0.9826,
+    "cnn_background_confidence": 0.9056,
     "cnn_part_presence": {
-      "head": 0.9617,
-      "body": 0.9319,
-      "legs": 0.0102
+      "head": 0.9938,
+      "body": 0.9994,
+      "legs": 0.0193
     },
     "cnn_part_boxes": {
       "head": [
-        31,
-        43,
-        24,
-        31
+        22,
+        28,
+        30,
+        47
       ],
       "body": [
-        21,
+        17,
         26,
-        76,
-        93
+        87,
+        97
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -11257,26 +11281,32 @@
     "label_model_status": "review",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "full_goose_good",
-    "cnn_anatomy_confidence": 0.5658,
+    "cnn_anatomy_confidence": 0.6461,
     "cnn_background_label": "land",
-    "cnn_background_confidence": 0.3803,
+    "cnn_background_confidence": 0.4721,
     "cnn_part_presence": {
-      "head": 0.9756,
-      "body": 0.9794,
-      "legs": 0.1883
+      "head": 0.9965,
+      "body": 0.9985,
+      "legs": 0.7202
     },
     "cnn_part_boxes": {
       "head": [
-        35,
-        22,
-        28,
-        27
+        33,
+        14,
+        32,
+        35
       ],
       "body": [
-        21,
+        17,
         25,
-        72,
-        56
+        79,
+        57
+      ],
+      "legs": [
+        36,
+        68,
+        38,
+        25
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -11661,27 +11691,33 @@
     "label_model_good_probability": 0.0,
     "label_model_status": "review",
     "label_model_threshold": 0.5,
-    "cnn_anatomy_label": "head_missing",
-    "cnn_anatomy_confidence": 0.5238,
-    "cnn_background_label": "mixed",
-    "cnn_background_confidence": 0.5428,
+    "cnn_anatomy_label": "full_goose_good",
+    "cnn_anatomy_confidence": 0.3918,
+    "cnn_background_label": "land",
+    "cnn_background_confidence": 0.586,
     "cnn_part_presence": {
-      "head": 0.9837,
-      "body": 0.992,
-      "legs": 0.2655
+      "head": 0.9869,
+      "body": 0.9934,
+      "legs": 0.8289
     },
     "cnn_part_boxes": {
       "head": [
-        37,
-        14,
-        35,
-        41
+        45,
+        19,
+        32,
+        40
       ],
       "body": [
-        17,
-        32,
-        92,
-        66
+        21,
+        28,
+        79,
+        57
+      ],
+      "legs": [
+        40,
+        76,
+        39,
+        20
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -12063,26 +12099,26 @@
     "label_model_status": "review",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "head_missing",
-    "cnn_anatomy_confidence": 0.4443,
-    "cnn_background_label": "mixed",
-    "cnn_background_confidence": 0.3592,
+    "cnn_anatomy_confidence": 0.5871,
+    "cnn_background_label": "land",
+    "cnn_background_confidence": 0.4448,
     "cnn_part_presence": {
-      "head": 0.9554,
-      "body": 0.9734,
-      "legs": 0.2135
+      "head": 0.9883,
+      "body": 0.9913,
+      "legs": 0.3249
     },
     "cnn_part_boxes": {
       "head": [
-        98,
-        58,
-        68,
-        103
+        83,
+        45,
+        90,
+        125
       ],
       "body": [
-        52,
-        103,
-        196,
-        174
+        45,
+        76,
+        214,
+        202
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -12459,27 +12495,33 @@
     "label_model_good_probability": 0.0,
     "label_model_status": "review",
     "label_model_threshold": 0.5,
-    "cnn_anatomy_label": "head_missing",
-    "cnn_anatomy_confidence": 0.3424,
-    "cnn_background_label": "water",
-    "cnn_background_confidence": 0.3353,
+    "cnn_anatomy_label": "full_goose_mask_bad",
+    "cnn_anatomy_confidence": 0.2786,
+    "cnn_background_label": "land",
+    "cnn_background_confidence": 0.6729,
     "cnn_part_presence": {
-      "head": 0.9105,
-      "body": 0.9374,
-      "legs": 0.2674
+      "head": 0.9708,
+      "body": 0.9646,
+      "legs": 0.8153
     },
     "cnn_part_boxes": {
       "head": [
-        125,
-        57,
-        67,
-        94
+        123,
+        58,
+        71,
+        90
       ],
       "body": [
-        61,
-        108,
-        216,
-        140
+        71,
+        98,
+        205,
+        121
+      ],
+      "legs": [
+        126,
+        197,
+        89,
+        68
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -12856,32 +12898,32 @@
     "label_model_status": "pass",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "full_goose_good",
-    "cnn_anatomy_confidence": 0.9786,
+    "cnn_anatomy_confidence": 0.8581,
     "cnn_background_label": "land",
-    "cnn_background_confidence": 0.9847,
+    "cnn_background_confidence": 0.8447,
     "cnn_part_presence": {
-      "head": 0.9998,
+      "head": 0.9993,
       "body": 1.0,
-      "legs": 0.6844
+      "legs": 0.9967
     },
     "cnn_part_boxes": {
       "head": [
-        133,
-        37,
-        185,
-        228
+        218,
+        82,
+        164,
+        151
       ],
       "body": [
-        54,
-        93,
-        427,
-        243
+        78,
+        98,
+        344,
+        174
       ],
       "legs": [
-        131,
-        322,
-        278,
-        77
+        186,
+        276,
+        221,
+        109
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -13262,32 +13304,32 @@
     "label_model_status": "pass",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "full_goose_good",
-    "cnn_anatomy_confidence": 0.9776,
+    "cnn_anatomy_confidence": 0.865,
     "cnn_background_label": "land",
-    "cnn_background_confidence": 0.977,
+    "cnn_background_confidence": 0.8702,
     "cnn_part_presence": {
-      "head": 0.9997,
+      "head": 0.9994,
       "body": 1.0,
-      "legs": 0.6859
+      "legs": 0.9951
     },
     "cnn_part_boxes": {
       "head": [
-        109,
-        41,
-        138,
-        202
+        147,
+        68,
+        134,
+        141
       ],
       "body": [
-        46,
-        85,
-        321,
-        216
+        63,
+        97,
+        272,
+        157
       ],
       "legs": [
-        106,
-        288,
-        214,
-        73
+        136,
+        250,
+        175,
+        104
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -13664,32 +13706,32 @@
     "label_model_status": "pass",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "full_goose_good",
-    "cnn_anatomy_confidence": 0.9859,
+    "cnn_anatomy_confidence": 0.8088,
     "cnn_background_label": "land",
-    "cnn_background_confidence": 0.9818,
+    "cnn_background_confidence": 0.8442,
     "cnn_part_presence": {
-      "head": 0.9998,
+      "head": 0.9989,
       "body": 1.0,
-      "legs": 0.6192
+      "legs": 0.9969
     },
     "cnn_part_boxes": {
       "head": [
-        128,
-        44,
-        177,
-        233
+        218,
+        82,
+        154,
+        150
       ],
       "body": [
-        52,
-        90,
-        403,
-        244
+        73,
+        87,
+        332,
+        186
       ],
       "legs": [
-        117,
-        318,
-        282,
-        77
+        182,
+        277,
+        207,
+        103
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -14065,32 +14107,32 @@
     "label_model_status": "review",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "full_goose_good",
-    "cnn_anatomy_confidence": 0.9782,
+    "cnn_anatomy_confidence": 0.8651,
     "cnn_background_label": "land",
-    "cnn_background_confidence": 0.9834,
+    "cnn_background_confidence": 0.868,
     "cnn_part_presence": {
-      "head": 0.9998,
+      "head": 0.9994,
       "body": 1.0,
-      "legs": 0.6935
+      "legs": 0.9971
     },
     "cnn_part_boxes": {
       "head": [
-        45,
-        16,
-        62,
-        94
+        70,
+        33,
+        57,
+        64
       ],
       "body": [
-        18,
-        38,
-        144,
-        102
+        27,
+        42,
+        115,
+        72
       ],
       "legs": [
-        45,
-        134,
-        93,
-        32
+        61,
+        115,
+        76,
+        47
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -14471,32 +14513,32 @@
     "label_model_status": "review",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "full_goose_good",
-    "cnn_anatomy_confidence": 0.9598,
+    "cnn_anatomy_confidence": 0.8959,
     "cnn_background_label": "land",
-    "cnn_background_confidence": 0.9655,
+    "cnn_background_confidence": 0.9021,
     "cnn_part_presence": {
-      "head": 0.9988,
+      "head": 0.9997,
       "body": 1.0,
-      "legs": 0.6572
+      "legs": 0.9952
     },
     "cnn_part_boxes": {
       "head": [
-        71,
+        75,
         35,
-        69,
-        100
+        80,
+        81
       ],
       "body": [
-        37,
-        54,
+        34,
+        55,
         162,
-        109
+        94
       ],
       "legs": [
-        67,
-        155,
-        112,
-        45
+        75,
+        143,
+        104,
+        61
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -14873,32 +14915,32 @@
     "label_model_status": "pass",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "full_goose_good",
-    "cnn_anatomy_confidence": 0.9863,
+    "cnn_anatomy_confidence": 0.8853,
     "cnn_background_label": "land",
-    "cnn_background_confidence": 0.9784,
+    "cnn_background_confidence": 0.8607,
     "cnn_part_presence": {
-      "head": 0.9997,
+      "head": 0.9996,
       "body": 1.0,
-      "legs": 0.6219
+      "legs": 0.998
     },
     "cnn_part_boxes": {
       "head": [
-        69,
-        24,
-        93,
-        112
+        109,
+        38,
+        87,
+        77
       ],
       "body": [
-        29,
-        44,
-        209,
-        119
+        36,
+        45,
+        179,
+        87
       ],
       "legs": [
-        63,
-        155,
-        148,
-        38
+        92,
+        135,
+        118,
+        54
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -15274,32 +15316,32 @@
     "label_model_status": "pass",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "full_goose_good",
-    "cnn_anatomy_confidence": 0.9851,
+    "cnn_anatomy_confidence": 0.8776,
     "cnn_background_label": "land",
-    "cnn_background_confidence": 0.9826,
+    "cnn_background_confidence": 0.8551,
     "cnn_part_presence": {
-      "head": 0.9998,
+      "head": 0.9995,
       "body": 1.0,
-      "legs": 0.6535
+      "legs": 0.998
     },
     "cnn_part_boxes": {
       "head": [
-        66,
-        21,
-        91,
-        110
+        109,
+        37,
+        84,
+        76
       ],
       "body": [
-        27,
+        35,
         43,
-        205,
-        115
+        174,
+        86
       ],
       "legs": [
-        62,
-        151,
-        142,
-        38
+        90,
+        132,
+        114,
+        52
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -15676,33 +15718,33 @@
     "label_model_good_probability": 0.0,
     "label_model_status": "review",
     "label_model_threshold": 0.5,
-    "cnn_anatomy_label": "full_goose_mask_bad",
-    "cnn_anatomy_confidence": 0.5379,
+    "cnn_anatomy_label": "full_goose_good",
+    "cnn_anatomy_confidence": 0.2227,
     "cnn_background_label": "land",
-    "cnn_background_confidence": 0.9512,
+    "cnn_background_confidence": 0.8675,
     "cnn_part_presence": {
-      "head": 0.9273,
-      "body": 0.8916,
-      "legs": 0.7508
+      "head": 0.9878,
+      "body": 0.9971,
+      "legs": 0.9706
     },
     "cnn_part_boxes": {
       "head": [
-        48,
-        28,
-        44,
-        53
+        62,
+        38,
+        37,
+        62
       ],
       "body": [
-        26,
-        49,
-        118,
-        102
+        31,
+        47,
+        100,
+        94
       ],
       "legs": [
-        62,
-        135,
-        38,
-        38
+        58,
+        131,
+        47,
+        45
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -16083,33 +16125,33 @@
     "label_model_good_probability": 0.0,
     "label_model_status": "review",
     "label_model_threshold": 0.5,
-    "cnn_anatomy_label": "full_goose_mask_bad",
-    "cnn_anatomy_confidence": 0.5094,
+    "cnn_anatomy_label": "body_missing",
+    "cnn_anatomy_confidence": 0.2549,
     "cnn_background_label": "land",
-    "cnn_background_confidence": 0.9442,
+    "cnn_background_confidence": 0.7298,
     "cnn_part_presence": {
-      "head": 0.9441,
-      "body": 0.945,
-      "legs": 0.8473
+      "head": 0.9606,
+      "body": 0.9746,
+      "legs": 0.8828
     },
     "cnn_part_boxes": {
       "head": [
-        110,
-        26,
-        105,
-        77
+        173,
+        46,
+        75,
+        80
       ],
       "body": [
-        52,
+        60,
         55,
-        285,
-        148
+        255,
+        138
       ],
       "legs": [
-        151,
-        182,
-        93,
-        44
+        137,
+        174,
+        108,
+        51
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -16486,33 +16528,21 @@
     "label_model_good_probability": 0.0,
     "label_model_status": "review",
     "label_model_threshold": 0.5,
-    "cnn_anatomy_label": "full_goose_mask_bad",
-    "cnn_anatomy_confidence": 0.5924,
-    "cnn_background_label": "land",
-    "cnn_background_confidence": 0.7818,
+    "cnn_anatomy_label": "unclear",
+    "cnn_anatomy_confidence": 0.3734,
+    "cnn_background_label": "unknown",
+    "cnn_background_confidence": 0.3737,
     "cnn_part_presence": {
-      "head": 0.7766,
-      "body": 0.7367,
-      "legs": 0.4604
+      "head": 0.7047,
+      "body": 0.3414,
+      "legs": 0.1318
     },
     "cnn_part_boxes": {
       "head": [
-        51,
-        17,
-        53,
-        50
-      ],
-      "body": [
-        19,
-        38,
-        154,
-        84
-      ],
-      "legs": [
-        69,
-        107,
-        47,
-        21
+        101,
+        23,
+        25,
+        42
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -16889,33 +16919,33 @@
     "label_model_good_probability": 1.0,
     "label_model_status": "pass",
     "label_model_threshold": 0.5,
-    "cnn_anatomy_label": "head_missing",
-    "cnn_anatomy_confidence": 0.6683,
+    "cnn_anatomy_label": "full_goose_good",
+    "cnn_anatomy_confidence": 0.696,
     "cnn_background_label": "mixed",
-    "cnn_background_confidence": 0.8633,
+    "cnn_background_confidence": 0.5012,
     "cnn_part_presence": {
-      "head": 0.9995,
-      "body": 0.9999,
-      "legs": 0.3553
+      "head": 0.9969,
+      "body": 0.9996,
+      "legs": 0.8127
     },
     "cnn_part_boxes": {
       "head": [
-        42,
-        6,
-        106,
-        76
+        99,
+        35,
+        64,
+        64
       ],
       "body": [
-        13,
-        26,
-        227,
-        151
+        33,
+        47,
+        173,
+        95
       ],
       "legs": [
-        50,
-        150,
-        138,
-        33
+        77,
+        125,
+        97,
+        38
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -17294,21 +17324,27 @@
     "label_model_good_probability": 0.0,
     "label_model_status": "review",
     "label_model_threshold": 0.5,
-    "cnn_anatomy_label": "unclear",
-    "cnn_anatomy_confidence": 0.6645,
+    "cnn_anatomy_label": "head_missing",
+    "cnn_anatomy_confidence": 0.4833,
     "cnn_background_label": "unknown",
-    "cnn_background_confidence": 0.4077,
+    "cnn_background_confidence": 0.42,
     "cnn_part_presence": {
-      "head": 0.3861,
-      "body": 0.332,
-      "legs": 0.1244
+      "head": 0.8599,
+      "body": 0.7144,
+      "legs": 0.0751
     },
     "cnn_part_boxes": {
       "head": [
-        91,
-        27,
-        94,
-        50
+        142,
+        30,
+        68,
+        52
+      ],
+      "body": [
+        47,
+        30,
+        243,
+        103
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -17685,33 +17721,33 @@
     "label_model_good_probability": 0.0,
     "label_model_status": "review",
     "label_model_threshold": 0.5,
-    "cnn_anatomy_label": "full_goose_mask_bad",
-    "cnn_anatomy_confidence": 0.4865,
+    "cnn_anatomy_label": "full_goose_good",
+    "cnn_anatomy_confidence": 0.3327,
     "cnn_background_label": "land",
-    "cnn_background_confidence": 0.9335,
+    "cnn_background_confidence": 0.8159,
     "cnn_part_presence": {
-      "head": 0.9357,
-      "body": 0.9275,
-      "legs": 0.7939
+      "head": 0.9882,
+      "body": 0.9979,
+      "legs": 0.9705
     },
     "cnn_part_boxes": {
       "head": [
-        82,
-        18,
-        71,
-        49
+        103,
+        33,
+        60,
+        50
       ],
       "body": [
-        41,
-        38,
-        199,
-        88
+        51,
+        40,
+        160,
+        74
       ],
       "legs": [
-        105,
-        113,
-        64,
-        29
+        96,
+        106,
+        77,
+        36
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -18088,33 +18124,33 @@
     "label_model_good_probability": 0.0,
     "label_model_status": "review",
     "label_model_threshold": 0.5,
-    "cnn_anatomy_label": "full_goose_mask_bad",
-    "cnn_anatomy_confidence": 0.4482,
+    "cnn_anatomy_label": "full_goose_good",
+    "cnn_anatomy_confidence": 0.3225,
     "cnn_background_label": "land",
-    "cnn_background_confidence": 0.9396,
+    "cnn_background_confidence": 0.8211,
     "cnn_part_presence": {
-      "head": 0.944,
-      "body": 0.9372,
-      "legs": 0.8072
+      "head": 0.9882,
+      "body": 0.9979,
+      "legs": 0.9718
     },
     "cnn_part_boxes": {
       "head": [
-        67,
-        17,
-        55,
-        39
+        83,
+        28,
+        48,
+        41
       ],
       "body": [
-        35,
+        41,
         33,
-        153,
-        70
+        128,
+        62
       ],
       "legs": [
-        84,
-        92,
-        50,
-        25
+        77,
+        89,
+        62,
+        30
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -18490,33 +18526,33 @@
     "label_model_good_probability": 0.0,
     "label_model_status": "review",
     "label_model_threshold": 0.5,
-    "cnn_anatomy_label": "full_goose_mask_bad",
-    "cnn_anatomy_confidence": 0.4653,
+    "cnn_anatomy_label": "full_goose_good",
+    "cnn_anatomy_confidence": 0.3954,
     "cnn_background_label": "land",
-    "cnn_background_confidence": 0.8924,
+    "cnn_background_confidence": 0.8348,
     "cnn_part_presence": {
-      "head": 0.9037,
-      "body": 0.8629,
-      "legs": 0.6275
+      "head": 0.9914,
+      "body": 0.9989,
+      "legs": 0.9806
     },
     "cnn_part_boxes": {
       "head": [
-        73,
-        26,
-        56,
-        39
+        88,
+        31,
+        53,
+        47
       ],
       "body": [
-        42,
         43,
-        158,
-        71
+        39,
+        137,
+        66
       ],
       "legs": [
-        84,
-        103,
-        56,
-        27
+        83,
+        99,
+        69,
+        36
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -18893,31 +18929,31 @@
     "label_model_status": "review",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "head_missing",
-    "cnn_anatomy_confidence": 0.531,
+    "cnn_anatomy_confidence": 0.3557,
     "cnn_background_label": "land",
-    "cnn_background_confidence": 0.7709,
+    "cnn_background_confidence": 0.4722,
     "cnn_part_presence": {
-      "head": 0.9729,
-      "body": 0.9867,
-      "legs": 0.755
+      "head": 0.9456,
+      "body": 0.9748,
+      "legs": 0.8175
     },
     "cnn_part_boxes": {
       "head": [
-        70,
-        13,
-        75,
-        58
+        120,
+        33,
+        47,
+        52
       ],
       "body": [
-        28,
-        36,
-        200,
-        103
+        42,
+        33,
+        164,
+        91
       ],
       "legs": [
-        90,
-        122,
-        79,
+        91,
+        111,
+        73,
         25
       ]
     },
@@ -19295,26 +19331,20 @@
     "label_model_status": "review",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "full_goose_mask_bad",
-    "cnn_anatomy_confidence": 0.5234,
+    "cnn_anatomy_confidence": 0.4563,
     "cnn_background_label": "land",
-    "cnn_background_confidence": 0.6966,
+    "cnn_background_confidence": 0.5111,
     "cnn_part_presence": {
-      "head": 0.5556,
-      "body": 0.4431,
-      "legs": 0.3044
+      "head": 0.7223,
+      "body": 0.346,
+      "legs": 0.1619
     },
     "cnn_part_boxes": {
       "head": [
-        55,
-        18,
-        67,
-        53
-      ],
-      "body": [
-        20,
-        38,
-        184,
-        82
+        118,
+        21,
+        30,
+        38
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -19691,21 +19721,27 @@
     "label_model_good_probability": 0.0,
     "label_model_status": "review",
     "label_model_threshold": 0.5,
-    "cnn_anatomy_label": "unclear",
-    "cnn_anatomy_confidence": 0.6503,
+    "cnn_anatomy_label": "full_goose_mask_bad",
+    "cnn_anatomy_confidence": 0.4876,
     "cnn_background_label": "land",
-    "cnn_background_confidence": 0.5769,
+    "cnn_background_confidence": 0.6211,
     "cnn_part_presence": {
-      "head": 0.388,
-      "body": 0.2474,
-      "legs": 0.1489
+      "head": 0.7868,
+      "body": 0.4831,
+      "legs": 0.2995
     },
     "cnn_part_boxes": {
       "head": [
-        43,
-        19,
-        65,
-        64
+        97,
+        25,
+        28,
+        42
+      ],
+      "body": [
+        23,
+        35,
+        149,
+        98
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -20079,33 +20115,33 @@
     "label_model_good_probability": 1.0,
     "label_model_status": "pass",
     "label_model_threshold": 0.5,
-    "cnn_anatomy_label": "full_goose_mask_bad",
-    "cnn_anatomy_confidence": 0.6369,
+    "cnn_anatomy_label": "head_missing",
+    "cnn_anatomy_confidence": 0.3283,
     "cnn_background_label": "land",
-    "cnn_background_confidence": 0.9273,
+    "cnn_background_confidence": 0.6361,
     "cnn_part_presence": {
-      "head": 0.875,
-      "body": 0.7975,
-      "legs": 0.6697
+      "head": 0.9652,
+      "body": 0.9871,
+      "legs": 0.9025
     },
     "cnn_part_boxes": {
       "head": [
-        64,
-        23,
-        65,
-        47
+        114,
+        30,
+        46,
+        54
       ],
       "body": [
         33,
-        40,
-        177,
-        89
+        28,
+        164,
+        99
       ],
       "legs": [
-        90,
-        114,
-        52,
-        31
+        82,
+        112,
+        75,
+        32
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -20483,15 +20519,28 @@
     "label_model_status": "review",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "unclear",
-    "cnn_anatomy_confidence": 0.8803,
+    "cnn_anatomy_confidence": 0.5708,
     "cnn_background_label": "unknown",
-    "cnn_background_confidence": 0.5108,
+    "cnn_background_confidence": 0.4883,
     "cnn_part_presence": {
-      "head": 0.2426,
-      "body": 0.1685,
-      "legs": 0.0649
+      "head": 0.6801,
+      "body": 0.4442,
+      "legs": 0.1079
     },
-    "cnn_part_boxes": {},
+    "cnn_part_boxes": {
+      "head": [
+        68,
+        15,
+        20,
+        20
+      ],
+      "body": [
+        19,
+        15,
+        104,
+        50
+      ]
+    },
     "cnn_model_path": "labels/goose_part_cnn.pt"
   },
   {
@@ -20867,15 +20916,22 @@
     "label_model_status": "review",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "unclear",
-    "cnn_anatomy_confidence": 0.8152,
+    "cnn_anatomy_confidence": 0.4155,
     "cnn_background_label": "unknown",
-    "cnn_background_confidence": 0.456,
+    "cnn_background_confidence": 0.3894,
     "cnn_part_presence": {
-      "head": 0.3016,
-      "body": 0.2276,
-      "legs": 0.105
+      "head": 0.6769,
+      "body": 0.3253,
+      "legs": 0.1198
     },
-    "cnn_part_boxes": {},
+    "cnn_part_boxes": {
+      "head": [
+        71,
+        15,
+        18,
+        24
+      ]
+    },
     "cnn_model_path": "labels/goose_part_cnn.pt"
   },
   {
@@ -21250,16 +21306,23 @@
     "label_model_good_probability": 0.0,
     "label_model_status": "review",
     "label_model_threshold": 0.5,
-    "cnn_anatomy_label": "unclear",
-    "cnn_anatomy_confidence": 0.8243,
-    "cnn_background_label": "unknown",
-    "cnn_background_confidence": 0.4826,
+    "cnn_anatomy_label": "full_goose_mask_bad",
+    "cnn_anatomy_confidence": 0.3704,
+    "cnn_background_label": "land",
+    "cnn_background_confidence": 0.4041,
     "cnn_part_presence": {
-      "head": 0.2801,
-      "body": 0.2056,
-      "legs": 0.0948
+      "head": 0.6782,
+      "body": 0.3465,
+      "legs": 0.1545
     },
-    "cnn_part_boxes": {},
+    "cnn_part_boxes": {
+      "head": [
+        67,
+        16,
+        16,
+        24
+      ]
+    },
     "cnn_model_path": "labels/goose_part_cnn.pt"
   },
   {
@@ -21634,27 +21697,27 @@
     "label_model_good_probability": 1.0,
     "label_model_status": "pass",
     "label_model_threshold": 0.5,
-    "cnn_anatomy_label": "full_goose_good",
-    "cnn_anatomy_confidence": 0.8812,
+    "cnn_anatomy_label": "head_missing",
+    "cnn_anatomy_confidence": 0.5328,
     "cnn_background_label": "sky",
-    "cnn_background_confidence": 0.9988,
+    "cnn_background_confidence": 0.9955,
     "cnn_part_presence": {
-      "head": 0.9914,
-      "body": 0.9752,
-      "legs": 0.0005
+      "head": 0.9888,
+      "body": 0.9997,
+      "legs": 0.0009
     },
     "cnn_part_boxes": {
       "head": [
-        29,
-        36,
-        44,
-        39
+        21,
+        47,
+        33,
+        31
       ],
       "body": [
-        13,
-        13,
-        132,
-        109
+        23,
+        16,
+        122,
+        105
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -22030,27 +22093,27 @@
     "label_model_good_probability": 0.0,
     "label_model_status": "review",
     "label_model_threshold": 0.5,
-    "cnn_anatomy_label": "full_goose_good",
-    "cnn_anatomy_confidence": 0.8619,
+    "cnn_anatomy_label": "head_missing",
+    "cnn_anatomy_confidence": 0.363,
     "cnn_background_label": "sky",
-    "cnn_background_confidence": 0.9991,
+    "cnn_background_confidence": 0.9964,
     "cnn_part_presence": {
-      "head": 0.9888,
-      "body": 0.9665,
-      "legs": 0.0004
+      "head": 0.9868,
+      "body": 0.9997,
+      "legs": 0.0009
     },
     "cnn_part_boxes": {
       "head": [
+        25,
+        69,
         32,
-        52,
-        42,
-        54
+        38
       ],
       "body": [
-        14,
-        19,
-        136,
-        151
+        25,
+        25,
+        123,
+        140
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -22424,27 +22487,27 @@
     "label_model_good_probability": 1.0,
     "label_model_status": "pass",
     "label_model_threshold": 0.5,
-    "cnn_anatomy_label": "full_goose_good",
-    "cnn_anatomy_confidence": 0.861,
+    "cnn_anatomy_label": "head_missing",
+    "cnn_anatomy_confidence": 0.4538,
     "cnn_background_label": "sky",
-    "cnn_background_confidence": 0.999,
+    "cnn_background_confidence": 0.9966,
     "cnn_part_presence": {
-      "head": 0.9884,
-      "body": 0.9653,
-      "legs": 0.0005
+      "head": 0.987,
+      "body": 0.9997,
+      "legs": 0.0006
     },
     "cnn_part_boxes": {
       "head": [
+        23,
+        49,
         30,
-        34,
-        41,
-        35
+        23
       ],
       "body": [
-        14,
-        12,
-        129,
-        99
+        24,
+        15,
+        118,
+        95
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -22824,26 +22887,26 @@
     "label_model_status": "pass",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "full_goose_good",
-    "cnn_anatomy_confidence": 0.7961,
+    "cnn_anatomy_confidence": 0.4014,
     "cnn_background_label": "sky",
-    "cnn_background_confidence": 0.9952,
+    "cnn_background_confidence": 0.9947,
     "cnn_part_presence": {
-      "head": 0.9739,
-      "body": 0.9374,
-      "legs": 0.0024
+      "head": 0.988,
+      "body": 0.9997,
+      "legs": 0.0014
     },
     "cnn_part_boxes": {
       "head": [
-        40,
-        49,
-        38,
-        41
+        25,
+        53,
+        35,
+        40
       ],
       "body": [
-        21,
+        24,
         23,
-        126,
-        121
+        127,
+        123
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -23220,27 +23283,33 @@
     "label_model_good_probability": 1.0,
     "label_model_status": "pass",
     "label_model_threshold": 0.5,
-    "cnn_anatomy_label": "head_missing",
-    "cnn_anatomy_confidence": 0.7701,
-    "cnn_background_label": "mixed",
-    "cnn_background_confidence": 0.9179,
+    "cnn_anatomy_label": "full_goose_good",
+    "cnn_anatomy_confidence": 0.7093,
+    "cnn_background_label": "land",
+    "cnn_background_confidence": 0.5203,
     "cnn_part_presence": {
-      "head": 0.9997,
-      "body": 1.0,
-      "legs": 0.1392
+      "head": 0.999,
+      "body": 0.9998,
+      "legs": 0.9165
     },
     "cnn_part_boxes": {
       "head": [
-        85,
-        5,
-        267,
-        155
+        146,
+        39,
+        150,
+        118
       ],
       "body": [
-        14,
-        50,
-        547,
-        266
+        97,
+        91,
+        404,
+        169
+      ],
+      "legs": [
+        182,
+        218,
+        217,
+        92
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -23617,33 +23686,33 @@
     "label_model_good_probability": 1.0,
     "label_model_status": "pass",
     "label_model_threshold": 0.5,
-    "cnn_anatomy_label": "head_missing",
-    "cnn_anatomy_confidence": 0.6811,
-    "cnn_background_label": "mixed",
-    "cnn_background_confidence": 0.6111,
+    "cnn_anatomy_label": "multi_goose",
+    "cnn_anatomy_confidence": 0.3121,
+    "cnn_background_label": "land",
+    "cnn_background_confidence": 0.6917,
     "cnn_part_presence": {
-      "head": 0.9965,
-      "body": 0.9991,
-      "legs": 0.5506
+      "head": 0.9959,
+      "body": 0.9979,
+      "legs": 0.9277
     },
     "cnn_part_boxes": {
       "head": [
-        79,
-        19,
-        106,
-        125
+        85,
+        46,
+        77,
+        106
       ],
       "body": [
-        28,
-        78,
-        260,
-        202
+        63,
+        97,
+        203,
+        139
       ],
       "legs": [
-        93,
-        226,
-        121,
-        67
+        104,
+        207,
+        104,
+        83
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -24016,21 +24085,33 @@
     "label_model_good_probability": 0.0,
     "label_model_status": "review",
     "label_model_threshold": 0.5,
-    "cnn_anatomy_label": "unclear",
-    "cnn_anatomy_confidence": 0.7062,
+    "cnn_anatomy_label": "head_missing",
+    "cnn_anatomy_confidence": 0.2865,
     "cnn_background_label": "land",
-    "cnn_background_confidence": 0.5609,
+    "cnn_background_confidence": 0.5405,
     "cnn_part_presence": {
-      "head": 0.3626,
-      "body": 0.2255,
-      "legs": 0.1355
+      "head": 0.9091,
+      "body": 0.9197,
+      "legs": 0.7324
     },
     "cnn_part_boxes": {
       "head": [
-        36,
-        10,
-        60,
-        38
+        83,
+        18,
+        27,
+        28
+      ],
+      "body": [
+        26,
+        19,
+        113,
+        51
+      ],
+      "legs": [
+        62,
+        61,
+        44,
+        16
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -24405,20 +24486,20 @@
     "label_model_status": "review",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "unclear",
-    "cnn_anatomy_confidence": 0.4977,
-    "cnn_background_label": "land",
-    "cnn_background_confidence": 0.597,
+    "cnn_anatomy_confidence": 0.4794,
+    "cnn_background_label": "unknown",
+    "cnn_background_confidence": 0.435,
     "cnn_part_presence": {
-      "head": 0.466,
-      "body": 0.3442,
-      "legs": 0.1974
+      "head": 0.6731,
+      "body": 0.3126,
+      "legs": 0.0961
     },
     "cnn_part_boxes": {
       "head": [
-        44,
-        11,
-        56,
-        32
+        97,
+        12,
+        25,
+        23
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -24795,27 +24876,27 @@
     "label_model_good_probability": 1.0,
     "label_model_status": "pass",
     "label_model_threshold": 0.5,
-    "cnn_anatomy_label": "full_goose_good",
-    "cnn_anatomy_confidence": 0.713,
+    "cnn_anatomy_label": "head_missing",
+    "cnn_anatomy_confidence": 0.6561,
     "cnn_background_label": "sky",
-    "cnn_background_confidence": 0.8866,
+    "cnn_background_confidence": 0.9549,
     "cnn_part_presence": {
-      "head": 0.9975,
-      "body": 0.9979,
-      "legs": 0.0237
+      "head": 0.99,
+      "body": 0.9989,
+      "legs": 0.0069
     },
     "cnn_part_boxes": {
       "head": [
-        35,
-        22,
-        69,
-        65
+        34,
+        43,
+        55,
+        57
       ],
       "body": [
-        23,
-        23,
-        173,
-        145
+        32,
+        28,
+        163,
+        136
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -25189,36 +25270,36 @@
       "sky": 0.0149,
       "water": 0.0015
     },
-    "label_model_good_probability": 0.0,
-    "label_model_status": "review",
+    "label_model_good_probability": 1.0,
+    "label_model_status": "pass",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "full_goose_good",
-    "cnn_anatomy_confidence": 0.5105,
+    "cnn_anatomy_confidence": 0.4814,
     "cnn_background_label": "land",
-    "cnn_background_confidence": 0.9811,
+    "cnn_background_confidence": 0.7596,
     "cnn_part_presence": {
-      "head": 0.9826,
-      "body": 0.9922,
-      "legs": 0.857
+      "head": 0.9899,
+      "body": 0.9992,
+      "legs": 0.9814
     },
     "cnn_part_boxes": {
       "head": [
-        192,
-        91,
-        156,
-        142
+        255,
+        121,
+        135,
+        163
       ],
       "body": [
-        124,
-        131,
-        367,
-        235
+        110,
+        127,
+        344,
+        237
       ],
       "legs": [
-        223,
-        354,
-        181,
-        111
+        220,
+        353,
+        184,
+        112
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -25592,36 +25673,36 @@
       "sky": 0.0257,
       "water": 0.0052
     },
-    "label_model_good_probability": 0.0,
-    "label_model_status": "review",
+    "label_model_good_probability": 1.0,
+    "label_model_status": "pass",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "full_goose_good",
-    "cnn_anatomy_confidence": 0.5295,
+    "cnn_anatomy_confidence": 0.4221,
     "cnn_background_label": "land",
-    "cnn_background_confidence": 0.984,
+    "cnn_background_confidence": 0.7803,
     "cnn_part_presence": {
       "head": 0.9883,
-      "body": 0.9951,
-      "legs": 0.829
+      "body": 0.9984,
+      "legs": 0.9757
     },
     "cnn_part_boxes": {
       "head": [
-        142,
-        82,
-        107,
-        123
+        171,
+        101,
+        96,
+        133
       ],
       "body": [
-        96,
-        123,
-        256,
-        184
+        87,
+        120,
+        244,
+        186
       ],
       "legs": [
-        155,
-        296,
-        139,
-        103
+        156,
+        293,
+        133,
+        102
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -25998,33 +26079,33 @@
     "label_model_good_probability": 1.0,
     "label_model_status": "pass",
     "label_model_threshold": 0.5,
-    "cnn_anatomy_label": "head_missing",
-    "cnn_anatomy_confidence": 0.5544,
+    "cnn_anatomy_label": "full_goose_good",
+    "cnn_anatomy_confidence": 0.5925,
     "cnn_background_label": "land",
-    "cnn_background_confidence": 0.9632,
+    "cnn_background_confidence": 0.8579,
     "cnn_part_presence": {
-      "head": 0.999,
-      "body": 0.9997,
-      "legs": 0.9674
+      "head": 0.9962,
+      "body": 0.9998,
+      "legs": 0.9914
     },
     "cnn_part_boxes": {
       "head": [
-        139,
-        44,
-        214,
-        283
+        226,
+        185,
+        155,
+        285
       ],
       "body": [
-        54,
-        132,
-        482,
-        586
+        97,
+        206,
+        355,
+        408
       ],
       "legs": [
         207,
-        644,
-        208,
-        192
+        592,
+        194,
+        211
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -26401,33 +26482,33 @@
     "label_model_good_probability": 0.0,
     "label_model_status": "review",
     "label_model_threshold": 0.5,
-    "cnn_anatomy_label": "head_missing",
-    "cnn_anatomy_confidence": 0.6712,
+    "cnn_anatomy_label": "full_goose_good",
+    "cnn_anatomy_confidence": 0.6078,
     "cnn_background_label": "land",
-    "cnn_background_confidence": 0.889,
+    "cnn_background_confidence": 0.8763,
     "cnn_part_presence": {
-      "head": 0.9993,
+      "head": 0.9978,
       "body": 0.9999,
-      "legs": 0.943
+      "legs": 0.9956
     },
     "cnn_part_boxes": {
       "head": [
-        119,
-        33,
-        212,
-        278
+        218,
+        145,
+        158,
+        287
       ],
       "body": [
-        39,
-        127,
-        476,
-        554
+        75,
+        157,
+        367,
+        409
       ],
       "legs": [
-        181,
-        590,
-        208,
-        165
+        191,
+        549,
+        201,
+        189
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -26804,27 +26885,33 @@
     "label_model_good_probability": 0.0,
     "label_model_status": "review",
     "label_model_threshold": 0.5,
-    "cnn_anatomy_label": "full_goose_mask_bad",
-    "cnn_anatomy_confidence": 0.3924,
+    "cnn_anatomy_label": "head_missing",
+    "cnn_anatomy_confidence": 0.2311,
     "cnn_background_label": "land",
-    "cnn_background_confidence": 0.4319,
+    "cnn_background_confidence": 0.4673,
     "cnn_part_presence": {
-      "head": 0.7383,
-      "body": 0.7098,
-      "legs": 0.2715
+      "head": 0.9179,
+      "body": 0.8582,
+      "legs": 0.5061
     },
     "cnn_part_boxes": {
       "head": [
-        86,
-        44,
-        48,
-        53
+        99,
+        41,
+        46,
+        55
       ],
       "body": [
-        48,
-        68,
-        152,
-        77
+        52,
+        62,
+        137,
+        74
+      ],
+      "legs": [
+        93,
+        122,
+        56,
+        35
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -27201,27 +27288,27 @@
     "label_model_good_probability": 0.0,
     "label_model_status": "review",
     "label_model_threshold": 0.5,
-    "cnn_anatomy_label": "unclear",
-    "cnn_anatomy_confidence": 0.4427,
+    "cnn_anatomy_label": "head_missing",
+    "cnn_anatomy_confidence": 0.2647,
     "cnn_background_label": "land",
-    "cnn_background_confidence": 0.3699,
+    "cnn_background_confidence": 0.3529,
     "cnn_part_presence": {
-      "head": 0.4659,
-      "body": 0.3533,
-      "legs": 0.076
+      "head": 0.9315,
+      "body": 0.9043,
+      "legs": 0.2721
     },
     "cnn_part_boxes": {
       "head": [
-        83,
-        41,
-        85,
-        90
+        112,
+        51,
+        62,
+        74
       ],
       "body": [
-        32,
-        89,
-        234,
-        109
+        57,
+        62,
+        179,
+        123
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -27598,33 +27685,33 @@
     "label_model_good_probability": 0.0,
     "label_model_status": "review",
     "label_model_threshold": 0.5,
-    "cnn_anatomy_label": "full_goose_mask_bad",
-    "cnn_anatomy_confidence": 0.3594,
+    "cnn_anatomy_label": "full_goose_good",
+    "cnn_anatomy_confidence": 0.4183,
     "cnn_background_label": "land",
-    "cnn_background_confidence": 0.9964,
+    "cnn_background_confidence": 0.8246,
     "cnn_part_presence": {
-      "head": 0.9877,
-      "body": 0.9879,
-      "legs": 0.9175
+      "head": 0.9969,
+      "body": 0.9992,
+      "legs": 0.969
     },
     "cnn_part_boxes": {
       "head": [
-        170,
-        113,
-        187,
-        236
+        164,
+        151,
+        158,
+        315
       ],
       "body": [
-        101,
-        215,
-        419,
-        476
+        114,
+        270,
+        382,
+        421
       ],
       "legs": [
-        221,
-        645,
-        172,
-        212
+        189,
+        619,
+        214,
+        260
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -28002,20 +28089,32 @@
     "label_model_status": "review",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "full_goose_mask_bad",
-    "cnn_anatomy_confidence": 0.4452,
+    "cnn_anatomy_confidence": 0.3626,
     "cnn_background_label": "land",
-    "cnn_background_confidence": 0.5624,
+    "cnn_background_confidence": 0.5036,
     "cnn_part_presence": {
-      "head": 0.4931,
-      "body": 0.3455,
-      "legs": 0.1314
+      "head": 0.7955,
+      "body": 0.5839,
+      "legs": 0.4137
     },
     "cnn_part_boxes": {
       "head": [
-        96,
-        43,
-        114,
-        113
+        176,
+        61,
+        50,
+        75
+      ],
+      "body": [
+        67,
+        82,
+        237,
+        136
+      ],
+      "legs": [
+        141,
+        199,
+        80,
+        41
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -28397,26 +28496,32 @@
     "label_model_status": "pass",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "full_goose_good",
-    "cnn_anatomy_confidence": 0.2856,
+    "cnn_anatomy_confidence": 0.559,
     "cnn_background_label": "water",
-    "cnn_background_confidence": 0.4313,
+    "cnn_background_confidence": 0.5139,
     "cnn_part_presence": {
-      "head": 0.8599,
-      "body": 0.8935,
-      "legs": 0.16
+      "head": 0.9965,
+      "body": 0.9983,
+      "legs": 0.7643
     },
     "cnn_part_boxes": {
       "head": [
-        353,
-        130,
-        156,
-        149
+        257,
+        71,
+        204,
+        194
       ],
       "body": [
-        197,
-        192,
-        505,
-        227
+        159,
+        151,
+        600,
+        272
+      ],
+      "legs": [
+        300,
+        356,
+        294,
+        142
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -28794,26 +28899,32 @@
     "label_model_status": "review",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "full_goose_good",
-    "cnn_anatomy_confidence": 0.2896,
+    "cnn_anatomy_confidence": 0.3383,
     "cnn_background_label": "land",
-    "cnn_background_confidence": 0.3335,
+    "cnn_background_confidence": 0.4558,
     "cnn_part_presence": {
-      "head": 0.9257,
-      "body": 0.946,
-      "legs": 0.3242
+      "head": 0.9899,
+      "body": 0.9925,
+      "legs": 0.779
     },
     "cnn_part_boxes": {
       "head": [
-        250,
-        110,
-        140,
-        150
+        206,
+        90,
+        144,
+        177
       ],
       "body": [
-        131,
-        177,
-        414,
-        247
+        145,
+        171,
+        402,
+        233
+      ],
+      "legs": [
+        249,
+        346,
+        183,
+        137
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -29191,32 +29302,32 @@
     "label_model_status": "review",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "full_goose_mask_bad",
-    "cnn_anatomy_confidence": 0.4059,
+    "cnn_anatomy_confidence": 0.4042,
     "cnn_background_label": "land",
-    "cnn_background_confidence": 0.7623,
+    "cnn_background_confidence": 0.664,
     "cnn_part_presence": {
-      "head": 0.8931,
-      "body": 0.9045,
-      "legs": 0.4882
+      "head": 0.9613,
+      "body": 0.9572,
+      "legs": 0.8302
     },
     "cnn_part_boxes": {
       "head": [
-        53,
-        20,
-        36,
-        45
+        60,
+        27,
+        32,
+        37
       ],
       "body": [
-        26,
+        31,
         42,
-        111,
-        64
+        97,
+        53
       ],
       "legs": [
-        57,
-        95,
-        39,
-        21
+        58,
+        87,
+        43,
+        30
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -29593,32 +29704,32 @@
     "label_model_status": "pass",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "full_goose_good",
-    "cnn_anatomy_confidence": 0.8187,
-    "cnn_background_label": "land",
-    "cnn_background_confidence": 0.6044,
+    "cnn_anatomy_confidence": 0.6396,
+    "cnn_background_label": "mixed",
+    "cnn_background_confidence": 0.5773,
     "cnn_part_presence": {
-      "head": 0.9881,
-      "body": 0.9988,
-      "legs": 0.6746
+      "head": 0.9968,
+      "body": 0.9999,
+      "legs": 0.975
     },
     "cnn_part_boxes": {
       "head": [
-        108,
-        84,
-        99,
-        175
+        177,
+        73,
+        98,
+        179
       ],
       "body": [
-        53,
-        103,
-        248,
-        223
+        42,
+        72,
+        251,
+        248
       ],
       "legs": [
-        117,
-        313,
-        154,
-        83
+        121,
+        305,
+        149,
+        82
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -29994,32 +30105,32 @@
     "label_model_status": "pass",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "full_goose_good",
-    "cnn_anatomy_confidence": 0.6977,
-    "cnn_background_label": "land",
-    "cnn_background_confidence": 0.6617,
+    "cnn_anatomy_confidence": 0.5648,
+    "cnn_background_label": "mixed",
+    "cnn_background_confidence": 0.5723,
     "cnn_part_presence": {
-      "head": 0.9839,
-      "body": 0.9962,
-      "legs": 0.7497
+      "head": 0.9934,
+      "body": 0.9993,
+      "legs": 0.9261
     },
     "cnn_part_boxes": {
       "head": [
-        117,
+        178,
         69,
-        102,
-        126
+        98,
+        133
       ],
       "body": [
-        61,
-        85,
-        264,
-        170
+        55,
+        77,
+        251,
+        186
       ],
       "legs": [
-        134,
-        250,
-        155,
-        72
+        130,
+        247,
+        138,
+        58
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -30395,32 +30506,32 @@
     "label_model_status": "pass",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "full_goose_good",
-    "cnn_anatomy_confidence": 0.5986,
+    "cnn_anatomy_confidence": 0.4138,
     "cnn_background_label": "mixed",
-    "cnn_background_confidence": 0.6981,
+    "cnn_background_confidence": 0.7601,
     "cnn_part_presence": {
-      "head": 0.9569,
-      "body": 0.9936,
-      "legs": 0.529
+      "head": 0.9916,
+      "body": 0.9992,
+      "legs": 0.8998
     },
     "cnn_part_boxes": {
       "head": [
-        38,
-        25,
-        33,
+        63,
+        21,
+        31,
         50
       ],
       "body": [
-        17,
-        31,
-        89,
-        68
+        15,
+        20,
+        88,
+        81
       ],
       "legs": [
-        43,
+        40,
         93,
-        49,
-        22
+        51,
+        20
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -30796,32 +30907,32 @@
     "label_model_status": "review",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "full_goose_good",
-    "cnn_anatomy_confidence": 0.4505,
+    "cnn_anatomy_confidence": 0.4891,
     "cnn_background_label": "mixed",
-    "cnn_background_confidence": 0.5022,
+    "cnn_background_confidence": 0.7794,
     "cnn_part_presence": {
-      "head": 0.9064,
-      "body": 0.9562,
-      "legs": 0.4227
+      "head": 0.9974,
+      "body": 0.9999,
+      "legs": 0.9297
     },
     "cnn_part_boxes": {
       "head": [
-        34,
-        29,
-        32,
-        46
+        59,
+        22,
+        30,
+        58
       ],
       "body": [
-        16,
-        33,
-        82,
-        77
+        11,
+        21,
+        84,
+        92
       ],
       "legs": [
-        40,
-        103,
-        44,
-        22
+        33,
+        106,
+        53,
+        24
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -31197,31 +31308,31 @@
     "label_model_status": "review",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "full_goose_good",
-    "cnn_anatomy_confidence": 0.5861,
+    "cnn_anatomy_confidence": 0.4227,
     "cnn_background_label": "mixed",
-    "cnn_background_confidence": 0.7405,
+    "cnn_background_confidence": 0.8152,
     "cnn_part_presence": {
-      "head": 0.952,
-      "body": 0.9934,
-      "legs": 0.4519
+      "head": 0.9946,
+      "body": 0.9996,
+      "legs": 0.9305
     },
     "cnn_part_boxes": {
       "head": [
-        38,
-        21,
-        34,
+        66,
+        16,
+        33,
         47
       ],
       "body": [
-        16,
-        27,
-        92,
-        61
+        12,
+        14,
+        95,
+        78
       ],
       "legs": [
-        42,
-        83,
-        52,
+        39,
+        84,
+        58,
         19
       ]
     },
@@ -31599,32 +31710,32 @@
     "label_model_status": "pass",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "full_goose_good",
-    "cnn_anatomy_confidence": 0.8262,
-    "cnn_background_label": "land",
-    "cnn_background_confidence": 0.6193,
+    "cnn_anatomy_confidence": 0.6788,
+    "cnn_background_label": "mixed",
+    "cnn_background_confidence": 0.5336,
     "cnn_part_presence": {
-      "head": 0.9886,
-      "body": 0.9989,
-      "legs": 0.6738
+      "head": 0.9978,
+      "body": 0.9999,
+      "legs": 0.9838
     },
     "cnn_part_boxes": {
       "head": [
-        106,
-        82,
+        175,
+        69,
         100,
-        175
+        185
       ],
       "body": [
-        52,
-        102,
-        246,
-        221
+        39,
+        69,
+        251,
+        246
       ],
       "legs": [
-        115,
-        311,
-        153,
-        81
+        119,
+        304,
+        151,
+        85
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -32000,32 +32111,32 @@
     "label_model_status": "review",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "full_goose_good",
-    "cnn_anatomy_confidence": 0.5954,
+    "cnn_anatomy_confidence": 0.3687,
     "cnn_background_label": "mixed",
-    "cnn_background_confidence": 0.7029,
+    "cnn_background_confidence": 0.7452,
     "cnn_part_presence": {
-      "head": 0.9591,
-      "body": 0.9927,
-      "legs": 0.5219
+      "head": 0.9888,
+      "body": 0.9985,
+      "legs": 0.8708
     },
     "cnn_part_boxes": {
       "head": [
-        33,
-        24,
-        30,
-        50
+        55,
+        22,
+        27,
+        49
       ],
       "body": [
-        15,
-        29,
-        81,
-        70
+        14,
+        21,
+        77,
+        81
       ],
       "legs": [
-        38,
-        93,
-        45,
-        23
+        36,
+        94,
+        44,
+        18
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -32401,32 +32512,32 @@
     "label_model_status": "review",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "full_goose_good",
-    "cnn_anatomy_confidence": 0.4203,
+    "cnn_anatomy_confidence": 0.5492,
     "cnn_background_label": "mixed",
-    "cnn_background_confidence": 0.6164,
+    "cnn_background_confidence": 0.7646,
     "cnn_part_presence": {
-      "head": 0.9115,
-      "body": 0.9727,
-      "legs": 0.5112
+      "head": 0.9977,
+      "body": 0.9999,
+      "legs": 0.9615
     },
     "cnn_part_boxes": {
       "head": [
-        36,
-        28,
-        31,
-        52
+        61,
+        21,
+        32,
+        62
       ],
       "body": [
-        17,
-        35,
-        84,
-        76
+        11,
+        20,
+        87,
+        95
       ],
       "legs": [
-        43,
-        104,
-        41,
-        24
+        35,
+        108,
+        56,
+        27
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -32804,31 +32915,31 @@
     "label_model_status": "review",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "full_goose_good",
-    "cnn_anatomy_confidence": 0.5252,
+    "cnn_anatomy_confidence": 0.3863,
     "cnn_background_label": "mixed",
-    "cnn_background_confidence": 0.7082,
+    "cnn_background_confidence": 0.7839,
     "cnn_part_presence": {
-      "head": 0.934,
-      "body": 0.9885,
-      "legs": 0.4605
+      "head": 0.9899,
+      "body": 0.9989,
+      "legs": 0.9099
     },
     "cnn_part_boxes": {
       "head": [
-        42,
-        22,
-        36,
-        43
+        69,
+        17,
+        35,
+        45
       ],
       "body": [
-        19,
-        27,
+        16,
+        16,
         97,
-        59
+        73
       ],
       "legs": [
-        48,
-        81,
-        52,
+        43,
+        82,
+        59,
         18
       ]
     },
@@ -33205,32 +33316,32 @@
     "label_model_status": "pass",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "full_goose_good",
-    "cnn_anatomy_confidence": 0.7373,
-    "cnn_background_label": "land",
-    "cnn_background_confidence": 0.6415,
+    "cnn_anatomy_confidence": 0.5655,
+    "cnn_background_label": "mixed",
+    "cnn_background_confidence": 0.5231,
     "cnn_part_presence": {
-      "head": 0.9839,
-      "body": 0.9959,
-      "legs": 0.686
+      "head": 0.9931,
+      "body": 0.999,
+      "legs": 0.9046
     },
     "cnn_part_boxes": {
       "head": [
-        126,
-        73,
-        110,
-        132
+        180,
+        71,
+        107,
+        131
       ],
       "body": [
-        63,
-        85,
-        292,
-        174
+        62,
+        87,
+        266,
+        177
       ],
       "legs": [
-        141,
-        253,
-        179,
-        73
+        137,
+        247,
+        145,
+        59
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -33607,32 +33718,32 @@
     "label_model_status": "pass",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "full_goose_good",
-    "cnn_anatomy_confidence": 0.8289,
-    "cnn_background_label": "land",
-    "cnn_background_confidence": 0.6003,
+    "cnn_anatomy_confidence": 0.6445,
+    "cnn_background_label": "mixed",
+    "cnn_background_confidence": 0.581,
     "cnn_part_presence": {
-      "head": 0.9891,
-      "body": 0.999,
-      "legs": 0.6763
+      "head": 0.997,
+      "body": 0.9999,
+      "legs": 0.9746
     },
     "cnn_part_boxes": {
       "head": [
-        109,
-        84,
-        103,
-        177
+        180,
+        73,
+        101,
+        180
       ],
       "body": [
-        54,
-        103,
-        255,
-        225
+        43,
+        72,
+        257,
+        250
       ],
       "legs": [
-        119,
-        315,
-        159,
-        84
+        123,
+        307,
+        153,
+        82
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -34008,32 +34119,32 @@
     "label_model_status": "review",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "full_goose_good",
-    "cnn_anatomy_confidence": 0.4541,
+    "cnn_anatomy_confidence": 0.4713,
     "cnn_background_label": "mixed",
-    "cnn_background_confidence": 0.5533,
+    "cnn_background_confidence": 0.7843,
     "cnn_part_presence": {
-      "head": 0.9174,
-      "body": 0.9646,
-      "legs": 0.4292
+      "head": 0.9973,
+      "body": 0.9999,
+      "legs": 0.9204
     },
     "cnn_part_boxes": {
       "head": [
-        36,
-        29,
-        34,
-        48
+        62,
+        22,
+        33,
+        60
       ],
       "body": [
-        17,
-        33,
-        88,
-        81
+        12,
+        22,
+        90,
+        95
       ],
       "legs": [
-        42,
-        106,
-        48,
-        23
+        35,
+        109,
+        56,
+        24
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -34408,27 +34519,33 @@
     "label_model_good_probability": 0.0,
     "label_model_status": "review",
     "label_model_threshold": 0.5,
-    "cnn_anatomy_label": "unclear",
-    "cnn_anatomy_confidence": 0.6947,
+    "cnn_anatomy_label": "head_missing",
+    "cnn_anatomy_confidence": 0.3171,
     "cnn_background_label": "mixed",
-    "cnn_background_confidence": 0.5776,
+    "cnn_background_confidence": 0.6917,
     "cnn_part_presence": {
-      "head": 0.6823,
-      "body": 0.8832,
-      "legs": 0.2698
+      "head": 0.9699,
+      "body": 0.9929,
+      "legs": 0.8434
     },
     "cnn_part_boxes": {
       "head": [
-        32,
+        58,
         17,
-        39,
-        39
+        25,
+        37
       ],
       "body": [
-        13,
-        25,
-        94,
-        56
+        15,
+        15,
+        83,
+        65
+      ],
+      "legs": [
+        41,
+        71,
+        41,
+        15
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -34812,31 +34929,31 @@
     "label_model_status": "review",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "full_goose_good",
-    "cnn_anatomy_confidence": 0.7723,
+    "cnn_anatomy_confidence": 0.498,
     "cnn_background_label": "mixed",
-    "cnn_background_confidence": 0.6912,
+    "cnn_background_confidence": 0.7503,
     "cnn_part_presence": {
-      "head": 0.9804,
-      "body": 0.9985,
-      "legs": 0.4842
+      "head": 0.9959,
+      "body": 0.9998,
+      "legs": 0.9634
     },
     "cnn_part_boxes": {
       "head": [
-        39,
-        21,
-        39,
-        53
+        72,
+        16,
+        37,
+        51
       ],
       "body": [
-        16,
-        27,
-        101,
-        65
+        13,
+        14,
+        103,
+        78
       ],
       "legs": [
-        41,
-        87,
-        64,
+        44,
+        86,
+        63,
         20
       ]
     },
@@ -35213,32 +35330,32 @@
     "label_model_status": "pass",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "full_goose_good",
-    "cnn_anatomy_confidence": 0.6625,
-    "cnn_background_label": "land",
-    "cnn_background_confidence": 0.6371,
+    "cnn_anatomy_confidence": 0.5477,
+    "cnn_background_label": "mixed",
+    "cnn_background_confidence": 0.5441,
     "cnn_part_presence": {
-      "head": 0.987,
-      "body": 0.9966,
-      "legs": 0.7655
+      "head": 0.9892,
+      "body": 0.9976,
+      "legs": 0.7963
     },
     "cnn_part_boxes": {
       "head": [
-        106,
-        63,
-        91,
-        116
+        150,
+        74,
+        78,
+        117
       ],
       "body": [
-        52,
-        80,
-        244,
-        170
+        56,
+        90,
+        222,
+        168
       ],
       "legs": [
+        112,
+        229,
         121,
-        242,
-        141,
-        70
+        61
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -35615,32 +35732,32 @@
     "label_model_status": "review",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "full_goose_good",
-    "cnn_anatomy_confidence": 0.3879,
+    "cnn_anatomy_confidence": 0.4979,
     "cnn_background_label": "mixed",
-    "cnn_background_confidence": 0.6831,
+    "cnn_background_confidence": 0.853,
     "cnn_part_presence": {
-      "head": 0.9184,
-      "body": 0.9804,
-      "legs": 0.5595
+      "head": 0.9983,
+      "body": 0.9999,
+      "legs": 0.9008
     },
     "cnn_part_boxes": {
       "head": [
-        37,
-        31,
-        28,
-        54
+        62,
+        21,
+        33,
+        69
       ],
       "body": [
+        9,
         18,
-        42,
-        79,
-        80
+        94,
+        118
       ],
       "legs": [
-        44,
-        116,
-        37,
-        21
+        30,
+        123,
+        62,
+        27
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -36016,32 +36133,32 @@
     "label_model_status": "pass",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "full_goose_good",
-    "cnn_anatomy_confidence": 0.572,
+    "cnn_anatomy_confidence": 0.4218,
     "cnn_background_label": "mixed",
-    "cnn_background_confidence": 0.7294,
+    "cnn_background_confidence": 0.7491,
     "cnn_part_presence": {
-      "head": 0.9527,
-      "body": 0.9921,
-      "legs": 0.4823
+      "head": 0.993,
+      "body": 0.9994,
+      "legs": 0.918
     },
     "cnn_part_boxes": {
       "head": [
-        58,
-        23,
-        52,
+        98,
+        20,
+        49,
         48
       ],
       "body": [
-        25,
-        28,
-        143,
-        66
+        23,
+        19,
+        137,
+        76
       ],
       "legs": [
-        66,
-        88,
-        79,
-        22
+        62,
+        89,
+        81,
+        19
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -36416,33 +36533,33 @@
     "label_model_good_probability": 0.0,
     "label_model_status": "review",
     "label_model_threshold": 0.5,
-    "cnn_anatomy_label": "head_missing",
-    "cnn_anatomy_confidence": 0.5201,
+    "cnn_anatomy_label": "full_goose_good",
+    "cnn_anatomy_confidence": 0.5278,
     "cnn_background_label": "mixed",
-    "cnn_background_confidence": 0.8697,
+    "cnn_background_confidence": 0.5836,
     "cnn_part_presence": {
-      "head": 0.9992,
-      "body": 0.9999,
-      "legs": 0.5964
+      "head": 0.9945,
+      "body": 0.9994,
+      "legs": 0.8784
     },
     "cnn_part_boxes": {
       "head": [
-        86,
-        18,
-        157,
-        136
+        210,
+        62,
+        112,
+        116
       ],
       "body": [
-        30,
-        52,
-        398,
-        236
+        64,
+        73,
+        302,
+        167
       ],
       "legs": [
-        121,
-        245,
-        211,
-        69
+        146,
+        226,
+        164,
+        50
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -36818,32 +36935,32 @@
     "label_model_status": "pass",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "full_goose_good",
-    "cnn_anatomy_confidence": 0.7676,
+    "cnn_anatomy_confidence": 0.561,
     "cnn_background_label": "mixed",
-    "cnn_background_confidence": 0.5661,
+    "cnn_background_confidence": 0.6055,
     "cnn_part_presence": {
-      "head": 0.9838,
-      "body": 0.998,
-      "legs": 0.6129
+      "head": 0.9971,
+      "body": 0.9999,
+      "legs": 0.9772
     },
     "cnn_part_boxes": {
       "head": [
-        57,
-        27,
-        53,
-        56
+        97,
+        21,
+        54,
+        59
       ],
       "body": [
-        26,
-        33,
-        139,
-        73
+        21,
+        20,
+        137,
+        85
       ],
       "legs": [
-        62,
-        101,
-        85,
-        27
+        63,
+        102,
+        83,
+        25
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -37219,32 +37336,32 @@
     "label_model_status": "review",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "full_goose_good",
-    "cnn_anatomy_confidence": 0.7512,
+    "cnn_anatomy_confidence": 0.3727,
     "cnn_background_label": "mixed",
-    "cnn_background_confidence": 0.5557,
+    "cnn_background_confidence": 0.7253,
     "cnn_part_presence": {
-      "head": 0.9817,
-      "body": 0.9973,
-      "legs": 0.62
+      "head": 0.9914,
+      "body": 0.9992,
+      "legs": 0.9166
     },
     "cnn_part_boxes": {
       "head": [
-        56,
-        26,
-        53,
-        55
+        97,
+        21,
+        50,
+        54
       ],
       "body": [
-        25,
-        31,
-        140,
-        71
+        22,
+        19,
+        138,
+        89
       ],
       "legs": [
-        62,
-        98,
-        85,
-        26
+        63,
+        100,
+        79,
+        21
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -37622,32 +37739,32 @@
     "label_model_status": "pass",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "full_goose_good",
-    "cnn_anatomy_confidence": 0.7038,
+    "cnn_anatomy_confidence": 0.4921,
     "cnn_background_label": "mixed",
-    "cnn_background_confidence": 0.7004,
+    "cnn_background_confidence": 0.7442,
     "cnn_part_presence": {
-      "head": 0.9796,
-      "body": 0.997,
-      "legs": 0.5476
+      "head": 0.9965,
+      "body": 0.9998,
+      "legs": 0.9566
     },
     "cnn_part_boxes": {
       "head": [
-        54,
-        25,
-        51,
+        96,
+        21,
+        52,
         61
       ],
       "body": [
-        22,
-        32,
-        142,
-        81
+        19,
+        20,
+        138,
+        94
       ],
       "legs": [
-        60,
-        106,
-        84,
-        28
+        58,
+        108,
+        86,
+        24
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -38027,32 +38144,32 @@
     "label_model_status": "pass",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "full_goose_good",
-    "cnn_anatomy_confidence": 0.6713,
+    "cnn_anatomy_confidence": 0.5502,
     "cnn_background_label": "mixed",
-    "cnn_background_confidence": 0.6484,
+    "cnn_background_confidence": 0.7836,
     "cnn_part_presence": {
-      "head": 0.9777,
-      "body": 0.9954,
-      "legs": 0.5487
+      "head": 0.9986,
+      "body": 1.0,
+      "legs": 0.9476
     },
     "cnn_part_boxes": {
       "head": [
-        39,
-        28,
-        33,
-        58
+        68,
+        22,
+        38,
+        63
       ],
       "body": [
-        17,
-        34,
-        98,
-        81
+        12,
+        22,
+        100,
+        96
       ],
       "legs": [
-        43,
-        108,
-        58,
-        29
+        37,
+        111,
+        65,
+        27
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -38429,32 +38546,32 @@
     "label_model_status": "pass",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "full_goose_good",
-    "cnn_anatomy_confidence": 0.7398,
+    "cnn_anatomy_confidence": 0.5522,
     "cnn_background_label": "land",
-    "cnn_background_confidence": 0.5803,
+    "cnn_background_confidence": 0.617,
     "cnn_part_presence": {
-      "head": 0.9792,
-      "body": 0.9974,
-      "legs": 0.6398
+      "head": 0.9945,
+      "body": 0.9997,
+      "legs": 0.9815
     },
     "cnn_part_boxes": {
       "head": [
-        106,
-        77,
-        94,
-        159
+        163,
+        78,
+        88,
+        160
       ],
       "body": [
-        54,
-        99,
-        238,
-        211
+        48,
+        77,
+        227,
+        221
       ],
       "legs": [
-        120,
-        297,
-        135,
-        71
+        125,
+        285,
+        123,
+        83
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -38830,32 +38947,32 @@
     "label_model_status": "pass",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "full_goose_good",
-    "cnn_anatomy_confidence": 0.7209,
-    "cnn_background_label": "land",
-    "cnn_background_confidence": 0.5831,
+    "cnn_anatomy_confidence": 0.5251,
+    "cnn_background_label": "mixed",
+    "cnn_background_confidence": 0.6491,
     "cnn_part_presence": {
-      "head": 0.9876,
-      "body": 0.9975,
-      "legs": 0.7445
+      "head": 0.9924,
+      "body": 0.9993,
+      "legs": 0.919
     },
     "cnn_part_boxes": {
       "head": [
-        109,
-        70,
-        101,
-        140
+        180,
+        73,
+        91,
+        143
       ],
       "body": [
-        54,
-        87,
-        262,
-        193
+        52,
+        76,
+        245,
+        209
       ],
       "legs": [
-        126,
-        270,
-        155,
-        79
+        124,
+        264,
+        142,
+        66
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
@@ -39231,31 +39348,31 @@
     "label_model_status": "pass",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "full_goose_good",
-    "cnn_anatomy_confidence": 0.7121,
+    "cnn_anatomy_confidence": 0.482,
     "cnn_background_label": "mixed",
-    "cnn_background_confidence": 0.7091,
+    "cnn_background_confidence": 0.761,
     "cnn_part_presence": {
-      "head": 0.9721,
-      "body": 0.9973,
-      "legs": 0.4898
+      "head": 0.9955,
+      "body": 0.9998,
+      "legs": 0.9558
     },
     "cnn_part_boxes": {
       "head": [
-        45,
-        19,
-        43,
+        81,
+        14,
+        40,
         44
       ],
       "body": [
-        19,
-        24,
-        111,
-        56
+        16,
+        13,
+        113,
+        67
       ],
       "legs": [
         49,
         75,
-        67,
+        69,
         17
       ]
     },
@@ -39631,26 +39748,26 @@
     "label_model_status": "review",
     "label_model_threshold": 0.5,
     "cnn_anatomy_label": "full_goose_good",
-    "cnn_anatomy_confidence": 0.8131,
+    "cnn_anatomy_confidence": 0.4798,
     "cnn_background_label": "sky",
-    "cnn_background_confidence": 0.7612,
+    "cnn_background_confidence": 0.9454,
     "cnn_part_presence": {
-      "head": 0.9776,
-      "body": 0.9809,
-      "legs": 0.1202
+      "head": 0.9895,
+      "body": 0.9995,
+      "legs": 0.0069
     },
     "cnn_part_boxes": {
       "head": [
-        37,
-        32,
-        37,
-        36
+        34,
+        41,
+        34,
+        34
       ],
       "body": [
-        19,
-        24,
-        100,
-        82
+        22,
+        22,
+        101,
+        93
       ]
     },
     "cnn_model_path": "labels/goose_part_cnn.pt"
