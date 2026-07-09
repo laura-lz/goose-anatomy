@@ -163,6 +163,12 @@ function queueItems(queue = state.queue) {
   if (queue === "crop-reject") {
     return state.items.filter((item) => item.item_kind === "crop" && item.crop_quality_status === "reject");
   }
+  if (queue === "goosetype-crops") {
+    return state.items.filter((item) => item.batch === "data/crops_goosetype_photos");
+  }
+  if (queue === "goosetype-unlabeled") {
+    return state.items.filter((item) => item.batch === "data/crops_goosetype_photos" && !state.labels[item.item_key]);
+  }
   if (queue === "crops") {
     return state.items.filter((item) => item.item_kind === "crop");
   }
