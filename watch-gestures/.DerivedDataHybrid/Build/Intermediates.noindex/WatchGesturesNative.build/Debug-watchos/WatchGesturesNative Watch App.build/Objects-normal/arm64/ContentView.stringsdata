@@ -1,0 +1,232 @@
+{
+  "source": "/Users/laurazhang/code/watch-gestures/WatchGesturesNative/WatchGesturesNative Watch App/ContentView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Capture setup",
+        "location": {
+          "startingColumn": 41,
+          "startingLine": 30
+        }
+      },
+      {
+        "comment": "",
+        "key": "Trial #%lld",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 15
+        }
+      },
+      {
+        "comment": "",
+        "key": "Stop impulses",
+        "location": {
+          "startingColumn": 61,
+          "startingLine": 70
+        }
+      },
+      {
+        "comment": "",
+        "key": "Run 20 impulses",
+        "location": {
+          "startingColumn": 79,
+          "startingLine": 70
+        }
+      },
+      {
+        "comment": "",
+        "key": "Stop tones",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 86
+        }
+      },
+      {
+        "comment": "",
+        "key": "Haptic sweep",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 100
+        }
+      },
+      {
+        "comment": "",
+        "key": "Export data",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 113
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 128
+        }
+      },
+      {
+        "comment": "",
+        "key": "Effort",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 356
+        }
+      },
+      {
+        "comment": "",
+        "key": "Force",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 381
+        }
+      },
+      {
+        "comment": "",
+        "key": "Finger",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 406
+        }
+      },
+      {
+        "comment": "",
+        "key": "Event",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 431
+        }
+      },
+      {
+        "comment": "",
+        "key": "Haptic",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 456
+        }
+      },
+      {
+        "comment": "",
+        "key": "Strap",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 481
+        }
+      },
+      {
+        "comment": "",
+        "key": "Setup",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 561
+        }
+      },
+      {
+        "comment": "",
+        "key": "Experiment",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 491
+        }
+      },
+      {
+        "comment": "",
+        "key": "Tools",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 544
+        }
+      },
+      {
+        "comment": "",
+        "key": "Diagnostics",
+        "location": {
+          "startingColumn": 21,
+          "startingLine": 553
+        }
+      },
+      {
+        "comment": "",
+        "key": "Purpose",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 492
+        }
+      },
+      {
+        "comment": "",
+        "key": "Protocol",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 499
+        }
+      },
+      {
+        "comment": "",
+        "key": "Strap",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 504
+        }
+      },
+      {
+        "comment": "",
+        "key": "Strap",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 510
+        }
+      },
+      {
+        "comment": "",
+        "key": "Haptic",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 515
+        }
+      },
+      {
+        "comment": "",
+        "key": "Strap",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 524
+        }
+      },
+      {
+        "comment": "",
+        "key": "Capture",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 530
+        }
+      },
+      {
+        "comment": "",
+        "key": "Sync trial",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 535
+        }
+      },
+      {
+        "comment": "",
+        "key": "Haptic",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 536
+        }
+      },
+      {
+        "comment": "",
+        "key": "Audio gate",
+        "location": {
+          "startingColumn": 27,
+          "startingLine": 549
+        }
+      }
+    ]
+  },
+  "version": 1
+}

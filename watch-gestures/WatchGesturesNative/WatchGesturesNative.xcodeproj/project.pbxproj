@@ -1,0 +1,1026 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		EDC769C030192B7E005828BD /* WatchGesturesNative Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = EDC769BF30192B7E005828BD /* WatchGesturesNative Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		EDC769AA30192B7E005828BD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = EDC7699430192B7D005828BD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EDC7699B30192B7D005828BD;
+			remoteInfo = WatchGesturesNative;
+		};
+		EDC769B430192B7E005828BD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = EDC7699430192B7D005828BD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EDC7699B30192B7D005828BD;
+			remoteInfo = WatchGesturesNative;
+		};
+		EDC769C130192B7E005828BD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = EDC7699430192B7D005828BD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EDC769BE30192B7E005828BD;
+			remoteInfo = "WatchGesturesNative Watch App";
+		};
+		EDC769CF30192B7F005828BD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = EDC7699430192B7D005828BD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EDC769BE30192B7E005828BD;
+			remoteInfo = "WatchGesturesNative Watch App";
+		};
+		EDC769D930192B7F005828BD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = EDC7699430192B7D005828BD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EDC769BE30192B7E005828BD;
+			remoteInfo = "WatchGesturesNative Watch App";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		EDC769E530192B7F005828BD /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				EDC769C030192B7E005828BD /* WatchGesturesNative Watch App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		EDC7699C30192B7D005828BD /* WatchGesturesNative.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WatchGesturesNative.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		EDC769A930192B7E005828BD /* WatchGesturesNativeTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WatchGesturesNativeTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		EDC769B330192B7E005828BD /* WatchGesturesNativeUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WatchGesturesNativeUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		EDC769BF30192B7E005828BD /* WatchGesturesNative Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "WatchGesturesNative Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		EDC769CE30192B7F005828BD /* WatchGesturesNative Watch AppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "WatchGesturesNative Watch AppTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		EDC769D830192B7F005828BD /* WatchGesturesNative Watch AppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "WatchGesturesNative Watch AppUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		A11CE00130192B7E005828BD /* Exceptions for "WatchGesturesNative Watch App" folder in "WatchGesturesNative Watch App" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = EDC769BE30192B7E005828BD /* WatchGesturesNative Watch App */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		EDC7699E30192B7D005828BD /* WatchGesturesNative */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = WatchGesturesNative;
+			sourceTree = "<group>";
+		};
+		EDC769AC30192B7E005828BD /* WatchGesturesNativeTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = WatchGesturesNativeTests;
+			sourceTree = "<group>";
+		};
+		EDC769B630192B7E005828BD /* WatchGesturesNativeUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = WatchGesturesNativeUITests;
+			sourceTree = "<group>";
+		};
+		EDC769C330192B7E005828BD /* WatchGesturesNative Watch App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				A11CE00130192B7E005828BD /* Exceptions for "WatchGesturesNative Watch App" folder in "WatchGesturesNative Watch App" target */,
+			);
+			path = "WatchGesturesNative Watch App";
+			sourceTree = "<group>";
+		};
+		EDC769D130192B7F005828BD /* WatchGesturesNative Watch AppTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "WatchGesturesNative Watch AppTests";
+			sourceTree = "<group>";
+		};
+		EDC769DB30192B7F005828BD /* WatchGesturesNative Watch AppUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "WatchGesturesNative Watch AppUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		EDC7699930192B7D005828BD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EDC769A630192B7E005828BD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EDC769B030192B7E005828BD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EDC769BC30192B7E005828BD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EDC769CB30192B7F005828BD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EDC769D530192B7F005828BD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		EDC7699330192B7D005828BD = {
+			isa = PBXGroup;
+			children = (
+				EDC7699E30192B7D005828BD /* WatchGesturesNative */,
+				EDC769AC30192B7E005828BD /* WatchGesturesNativeTests */,
+				EDC769B630192B7E005828BD /* WatchGesturesNativeUITests */,
+				EDC769C330192B7E005828BD /* WatchGesturesNative Watch App */,
+				EDC769D130192B7F005828BD /* WatchGesturesNative Watch AppTests */,
+				EDC769DB30192B7F005828BD /* WatchGesturesNative Watch AppUITests */,
+				EDC7699D30192B7D005828BD /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		EDC7699D30192B7D005828BD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				EDC7699C30192B7D005828BD /* WatchGesturesNative.app */,
+				EDC769A930192B7E005828BD /* WatchGesturesNativeTests.xctest */,
+				EDC769B330192B7E005828BD /* WatchGesturesNativeUITests.xctest */,
+				EDC769BF30192B7E005828BD /* WatchGesturesNative Watch App.app */,
+				EDC769CE30192B7F005828BD /* WatchGesturesNative Watch AppTests.xctest */,
+				EDC769D830192B7F005828BD /* WatchGesturesNative Watch AppUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		EDC7699B30192B7D005828BD /* WatchGesturesNative */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EDC769E630192B7F005828BD /* Build configuration list for PBXNativeTarget "WatchGesturesNative" */;
+			buildPhases = (
+				EDC7699830192B7D005828BD /* Sources */,
+				EDC7699930192B7D005828BD /* Frameworks */,
+				EDC7699A30192B7D005828BD /* Resources */,
+				EDC769E530192B7F005828BD /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EDC769C230192B7E005828BD /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				EDC7699E30192B7D005828BD /* WatchGesturesNative */,
+			);
+			name = WatchGesturesNative;
+			packageProductDependencies = (
+			);
+			productName = WatchGesturesNative;
+			productReference = EDC7699C30192B7D005828BD /* WatchGesturesNative.app */;
+			productType = "com.apple.product-type.application";
+		};
+		EDC769A830192B7E005828BD /* WatchGesturesNativeTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EDC769E930192B7F005828BD /* Build configuration list for PBXNativeTarget "WatchGesturesNativeTests" */;
+			buildPhases = (
+				EDC769A530192B7E005828BD /* Sources */,
+				EDC769A630192B7E005828BD /* Frameworks */,
+				EDC769A730192B7E005828BD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EDC769AB30192B7E005828BD /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				EDC769AC30192B7E005828BD /* WatchGesturesNativeTests */,
+			);
+			name = WatchGesturesNativeTests;
+			packageProductDependencies = (
+			);
+			productName = WatchGesturesNativeTests;
+			productReference = EDC769A930192B7E005828BD /* WatchGesturesNativeTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		EDC769B230192B7E005828BD /* WatchGesturesNativeUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EDC769EC30192B7F005828BD /* Build configuration list for PBXNativeTarget "WatchGesturesNativeUITests" */;
+			buildPhases = (
+				EDC769AF30192B7E005828BD /* Sources */,
+				EDC769B030192B7E005828BD /* Frameworks */,
+				EDC769B130192B7E005828BD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EDC769B530192B7E005828BD /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				EDC769B630192B7E005828BD /* WatchGesturesNativeUITests */,
+			);
+			name = WatchGesturesNativeUITests;
+			packageProductDependencies = (
+			);
+			productName = WatchGesturesNativeUITests;
+			productReference = EDC769B330192B7E005828BD /* WatchGesturesNativeUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		EDC769BE30192B7E005828BD /* WatchGesturesNative Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EDC769E230192B7F005828BD /* Build configuration list for PBXNativeTarget "WatchGesturesNative Watch App" */;
+			buildPhases = (
+				EDC769BB30192B7E005828BD /* Sources */,
+				EDC769BC30192B7E005828BD /* Frameworks */,
+				EDC769BD30192B7E005828BD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				EDC769C330192B7E005828BD /* WatchGesturesNative Watch App */,
+			);
+			name = "WatchGesturesNative Watch App";
+			packageProductDependencies = (
+			);
+			productName = "WatchGesturesNative Watch App";
+			productReference = EDC769BF30192B7E005828BD /* WatchGesturesNative Watch App.app */;
+			productType = "com.apple.product-type.application";
+		};
+		EDC769CD30192B7F005828BD /* WatchGesturesNative Watch AppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EDC769EF30192B7F005828BD /* Build configuration list for PBXNativeTarget "WatchGesturesNative Watch AppTests" */;
+			buildPhases = (
+				EDC769CA30192B7F005828BD /* Sources */,
+				EDC769CB30192B7F005828BD /* Frameworks */,
+				EDC769CC30192B7F005828BD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EDC769D030192B7F005828BD /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				EDC769D130192B7F005828BD /* WatchGesturesNative Watch AppTests */,
+			);
+			name = "WatchGesturesNative Watch AppTests";
+			packageProductDependencies = (
+			);
+			productName = "WatchGesturesNative Watch AppTests";
+			productReference = EDC769CE30192B7F005828BD /* WatchGesturesNative Watch AppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		EDC769D730192B7F005828BD /* WatchGesturesNative Watch AppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EDC769F230192B7F005828BD /* Build configuration list for PBXNativeTarget "WatchGesturesNative Watch AppUITests" */;
+			buildPhases = (
+				EDC769D430192B7F005828BD /* Sources */,
+				EDC769D530192B7F005828BD /* Frameworks */,
+				EDC769D630192B7F005828BD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EDC769DA30192B7F005828BD /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				EDC769DB30192B7F005828BD /* WatchGesturesNative Watch AppUITests */,
+			);
+			name = "WatchGesturesNative Watch AppUITests";
+			packageProductDependencies = (
+			);
+			productName = "WatchGesturesNative Watch AppUITests";
+			productReference = EDC769D830192B7F005828BD /* WatchGesturesNative Watch AppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		EDC7699430192B7D005828BD /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2660;
+				TargetAttributes = {
+					EDC7699B30192B7D005828BD = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					EDC769A830192B7E005828BD = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = EDC7699B30192B7D005828BD;
+					};
+					EDC769B230192B7E005828BD = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = EDC7699B30192B7D005828BD;
+					};
+					EDC769BE30192B7E005828BD = {
+						CreatedOnToolsVersion = 26.2;
+						SystemCapabilities = {
+							com.apple.HealthKit = {
+								enabled = 1;
+							};
+						};
+					};
+					EDC769CD30192B7F005828BD = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = EDC769BE30192B7E005828BD;
+					};
+					EDC769D730192B7F005828BD = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = EDC769BE30192B7E005828BD;
+					};
+				};
+			};
+			buildConfigurationList = EDC7699730192B7D005828BD /* Build configuration list for PBXProject "WatchGesturesNative" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = EDC7699330192B7D005828BD;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = EDC7699D30192B7D005828BD /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EDC7699B30192B7D005828BD /* WatchGesturesNative */,
+				EDC769A830192B7E005828BD /* WatchGesturesNativeTests */,
+				EDC769B230192B7E005828BD /* WatchGesturesNativeUITests */,
+				EDC769BE30192B7E005828BD /* WatchGesturesNative Watch App */,
+				EDC769CD30192B7F005828BD /* WatchGesturesNative Watch AppTests */,
+				EDC769D730192B7F005828BD /* WatchGesturesNative Watch AppUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		EDC7699A30192B7D005828BD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EDC769A730192B7E005828BD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EDC769B130192B7E005828BD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EDC769BD30192B7E005828BD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EDC769CC30192B7F005828BD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EDC769D630192B7F005828BD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		EDC7699830192B7D005828BD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EDC769A530192B7E005828BD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EDC769AF30192B7E005828BD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EDC769BB30192B7E005828BD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EDC769CA30192B7F005828BD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EDC769D430192B7F005828BD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		EDC769AB30192B7E005828BD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EDC7699B30192B7D005828BD /* WatchGesturesNative */;
+			targetProxy = EDC769AA30192B7E005828BD /* PBXContainerItemProxy */;
+		};
+		EDC769B530192B7E005828BD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EDC7699B30192B7D005828BD /* WatchGesturesNative */;
+			targetProxy = EDC769B430192B7E005828BD /* PBXContainerItemProxy */;
+		};
+		EDC769C230192B7E005828BD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EDC769BE30192B7E005828BD /* WatchGesturesNative Watch App */;
+			targetProxy = EDC769C130192B7E005828BD /* PBXContainerItemProxy */;
+		};
+		EDC769D030192B7F005828BD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EDC769BE30192B7E005828BD /* WatchGesturesNative Watch App */;
+			targetProxy = EDC769CF30192B7F005828BD /* PBXContainerItemProxy */;
+		};
+		EDC769DA30192B7F005828BD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EDC769BE30192B7E005828BD /* WatchGesturesNative Watch App */;
+			targetProxy = EDC769D930192B7F005828BD /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		EDC769E030192B7F005828BD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 75WTBX272L;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		EDC769E130192B7F005828BD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 75WTBX272L;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		EDC769E330192B7F005828BD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "WatchGesturesNative Watch App/WatchGesturesNativeWatchApp.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 75WTBX272L;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "WatchGesturesNative Watch App/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Laura.WatchGesturesNative.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Debug;
+		};
+		EDC769E430192B7F005828BD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "WatchGesturesNative Watch App/WatchGesturesNativeWatchApp.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 75WTBX272L;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "WatchGesturesNative Watch App/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Laura.WatchGesturesNative.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Release;
+		};
+		EDC769E730192B7F005828BD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 75WTBX272L;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = WatchGesturesNative;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Record the Apple Watch output at a fixed distance for acoustic sensing calibration.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Laura.WatchGesturesNative;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		EDC769E830192B7F005828BD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 75WTBX272L;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = WatchGesturesNative;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Record the Apple Watch output at a fixed distance for acoustic sensing calibration.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Laura.WatchGesturesNative;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		EDC769EA30192B7F005828BD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 75WTBX272L;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Laura.WatchGesturesNativeTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WatchGesturesNative.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/WatchGesturesNative";
+			};
+			name = Debug;
+		};
+		EDC769EB30192B7F005828BD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 75WTBX272L;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Laura.WatchGesturesNativeTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WatchGesturesNative.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/WatchGesturesNative";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		EDC769ED30192B7F005828BD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 75WTBX272L;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Laura.WatchGesturesNativeUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = WatchGesturesNative;
+			};
+			name = Debug;
+		};
+		EDC769EE30192B7F005828BD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 75WTBX272L;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Laura.WatchGesturesNativeUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = WatchGesturesNative;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		EDC769F030192B7F005828BD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 75WTBX272L;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Laura.WatchGesturesNative-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WatchGesturesNative Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/WatchGesturesNative Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Debug;
+		};
+		EDC769F130192B7F005828BD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 75WTBX272L;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Laura.WatchGesturesNative-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WatchGesturesNative Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/WatchGesturesNative Watch App";
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Release;
+		};
+		EDC769F330192B7F005828BD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 75WTBX272L;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Laura.WatchGesturesNative-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "WatchGesturesNative Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Debug;
+		};
+		EDC769F430192B7F005828BD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 75WTBX272L;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "Laura.WatchGesturesNative-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "WatchGesturesNative Watch App";
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 26.2;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		EDC7699730192B7D005828BD /* Build configuration list for PBXProject "WatchGesturesNative" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EDC769E030192B7F005828BD /* Debug */,
+				EDC769E130192B7F005828BD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EDC769E230192B7F005828BD /* Build configuration list for PBXNativeTarget "WatchGesturesNative Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EDC769E330192B7F005828BD /* Debug */,
+				EDC769E430192B7F005828BD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EDC769E630192B7F005828BD /* Build configuration list for PBXNativeTarget "WatchGesturesNative" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EDC769E730192B7F005828BD /* Debug */,
+				EDC769E830192B7F005828BD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EDC769E930192B7F005828BD /* Build configuration list for PBXNativeTarget "WatchGesturesNativeTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EDC769EA30192B7F005828BD /* Debug */,
+				EDC769EB30192B7F005828BD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EDC769EC30192B7F005828BD /* Build configuration list for PBXNativeTarget "WatchGesturesNativeUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EDC769ED30192B7F005828BD /* Debug */,
+				EDC769EE30192B7F005828BD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EDC769EF30192B7F005828BD /* Build configuration list for PBXNativeTarget "WatchGesturesNative Watch AppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EDC769F030192B7F005828BD /* Debug */,
+				EDC769F130192B7F005828BD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EDC769F230192B7F005828BD /* Build configuration list for PBXNativeTarget "WatchGesturesNative Watch AppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EDC769F330192B7F005828BD /* Debug */,
+				EDC769F430192B7F005828BD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = EDC7699430192B7D005828BD /* Project object */;
+}

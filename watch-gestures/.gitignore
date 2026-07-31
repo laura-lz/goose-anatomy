@@ -1,0 +1,12 @@
+.DerivedData/
+.DerivedDataSigned/
+WatchGesturesNative/.DerivedData*/
+WatchGesturesNative/WatchGesturesNative.xcodeproj/xcuserdata/
+.matplotlib-cache/
+.pycache/
+.venv/
+__pycache__/
+analysis/*.svg
+analysis/models/
+captures/
+profile-backup/

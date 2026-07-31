@@ -1,0 +1,76 @@
+{
+  "buildCommand" : {
+    "command" : "build",
+    "skipDependencies" : false,
+    "style" : "buildOnly"
+  },
+  "configuredTargets" : [
+    {
+      "guid" : "7c85c0f7aa80ef9fcfbd6569ea0d3df5c72f5591e52c80ec299b6423532b8bfc"
+    },
+    {
+      "guid" : "7c85c0f7aa80ef9fcfbd6569ea0d3df5bb59efc1aa055836f3c35f74e12a6aab"
+    }
+  ],
+  "containerPath" : "/Users/laurazhang/code/watch-gestures/WatchGesturesNative/WatchGesturesNative.xcodeproj",
+  "continueBuildingAfterErrors" : false,
+  "dependencyScope" : "workspace",
+  "enableIndexBuildArena" : false,
+  "hideShellScriptEnvironment" : false,
+  "parameters" : {
+    "action" : "build",
+    "activeArchitecture" : "undefined_arch",
+    "activeRunDestination" : {
+      "disableOnlyActiveArch" : true,
+      "hostTargetedPlatform" : null,
+      "platform" : "watchos",
+      "sdk" : "watchos26.5",
+      "sdkVariant" : "watchos",
+      "supportedArchitectures" : [
+        "armv4t",
+        "armv5",
+        "armv6",
+        "armv7",
+        "armv7f",
+        "armv7s",
+        "armv7k",
+        "arm64",
+        "arm64e"
+      ],
+      "targetArchitecture" : "undefined_arch"
+    },
+    "arenaInfo" : {
+      "buildIntermediatesPath" : "/Users/laurazhang/code/watch-gestures/.DerivedDataRange/Build/Intermediates.noindex",
+      "buildProductsPath" : "/Users/laurazhang/code/watch-gestures/.DerivedDataRange/Build/Products",
+      "derivedDataPath" : "/Users/laurazhang/code/watch-gestures/.DerivedDataRange",
+      "indexDataStoreFolderPath" : "/Users/laurazhang/code/watch-gestures/.DerivedDataRange/Index.noindex/DataStore",
+      "indexEnableDataStore" : true,
+      "indexPCHPath" : "/Users/laurazhang/code/watch-gestures/.DerivedDataRange/Index.noindex/PrecompiledHeaders",
+      "pchPath" : "/Users/laurazhang/code/watch-gestures/.DerivedDataRange/Build/Intermediates.noindex/PrecompiledHeaders"
+    },
+    "configurationName" : "Debug",
+    "overrides" : {
+      "commandLine" : {
+        "table" : {
+          "CODE_SIGNING_ALLOWED" : "NO"
+        }
+      },
+      "synthesized" : {
+        "table" : {
+          "ACTION" : "build",
+          "CLANG_COVERAGE_MAPPING" : "YES",
+          "CLANG_PROFILE_DATA_DIRECTORY" : "/Users/laurazhang/code/watch-gestures/.DerivedDataRange/Build/ProfileData",
+          "ENABLE_PREVIEWS" : "NO",
+          "ENABLE_XOJIT_PREVIEWS" : "YES",
+          "ONLY_ACTIVE_ARCH" : "YES"
+        }
+      }
+    }
+  },
+  "schemeCommand" : "launch",
+  "showNonLoggedProgress" : true,
+  "useDryRun" : false,
+  "useImplicitDependencies" : true,
+  "useLegacyBuildLocations" : false,
+  "useParallelTargets" : true
+}

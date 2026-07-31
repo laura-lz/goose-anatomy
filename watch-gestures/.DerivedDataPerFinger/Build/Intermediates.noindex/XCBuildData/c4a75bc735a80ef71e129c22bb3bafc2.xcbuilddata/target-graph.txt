@@ -1,0 +1,4 @@
+Target dependency graph (2 targets)
+Target 'WatchGesturesNative' in project 'WatchGesturesNative'
+➜ Explicit dependency on target 'WatchGesturesNative Watch App' in project 'WatchGesturesNative'
+Target 'WatchGesturesNative Watch App' in project 'WatchGesturesNative' (no dependencies)

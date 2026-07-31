@@ -1,0 +1,8 @@
+block,label,start_s,end_s,frames,prediction_original,prediction_original_minus_session_mean,prediction_original_minus_state_reference,prediction_differential_held
+open_1,open,0.5,1.1,60,open,open,open,fist
+fist_1,fist,2.2,2.8,60,fist,fist,fist,open
+open_2,open,3.2,3.8,60,open,open,open,open
+fist_2,fist,4.2,4.8,60,open,open,open,open
+open_3,open,5.2,5.8,60,fist,fist,fist,open
+fist_3,fist,6.2,6.8,60,open,open,open,open
+open_4,open,7.2,7.8,60,fist,fist,fist,open

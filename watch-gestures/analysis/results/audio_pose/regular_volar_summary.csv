@@ -1,0 +1,5 @@
+representation,separation_ratio,exact_permutation_p,lobo_correct,lobo_total,lobo_accuracy,predictions
+original,0.5953537875011479,0.9142857142857143,1,7,0.14285714285714285,fist;open;fist;open;fist;open;open
+original_minus_session_mean,0.5953537875011479,0.9142857142857143,1,7,0.14285714285714285,fist;open;fist;open;fist;open;open
+original_minus_state_reference,0.595353787501148,0.9142857142857143,1,7,0.14285714285714285,fist;open;fist;open;fist;open;open
+differential_held,0.759445865126688,0.4857142857142857,4,7,0.5714285714285714,open;open;fist;fist;open;fist;fist

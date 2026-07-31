@@ -1,0 +1,159 @@
+{
+  "" : {
+    "diagnostics" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/WatchGesturesNative Watch App-primary.dia",
+    "emit-module-dependencies" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/WatchGesturesNative Watch App-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/WatchGesturesNative Watch App-primary-emit-module.dia",
+    "pch" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/WatchGesturesNative Watch App-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/WatchGesturesNative Watch App-primary.swiftdeps"
+  },
+  "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/GeneratedAssetSymbols.bc",
+    "object" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/GeneratedAssetSymbols~partial.swiftmodule"
+  },
+  "/Users/laurazhang/code/watch-gestures/WatchGesturesNative/WatchGesturesNative Watch App/AcousticGateProcessor.swift" : {
+    "const-values" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/AcousticGateProcessor.swiftconstvalues",
+    "dependencies" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/AcousticGateProcessor.d",
+    "diagnostics" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/AcousticGateProcessor.dia",
+    "index-unit-output-path" : "/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/AcousticGateProcessor.o",
+    "llvm-bc" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/AcousticGateProcessor.bc",
+    "object" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/AcousticGateProcessor.o",
+    "swift-dependencies" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/AcousticGateProcessor.swiftdeps",
+    "swiftmodule" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/AcousticGateProcessor~partial.swiftmodule"
+  },
+  "/Users/laurazhang/code/watch-gestures/WatchGesturesNative/WatchGesturesNative Watch App/AudioProbeRunner.swift" : {
+    "const-values" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/AudioProbeRunner.swiftconstvalues",
+    "dependencies" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/AudioProbeRunner.d",
+    "diagnostics" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/AudioProbeRunner.dia",
+    "index-unit-output-path" : "/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/AudioProbeRunner.o",
+    "llvm-bc" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/AudioProbeRunner.bc",
+    "object" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/AudioProbeRunner.o",
+    "swift-dependencies" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/AudioProbeRunner.swiftdeps",
+    "swiftmodule" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/AudioProbeRunner~partial.swiftmodule"
+  },
+  "/Users/laurazhang/code/watch-gestures/WatchGesturesNative/WatchGesturesNative Watch App/AudioProbeView.swift" : {
+    "const-values" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/AudioProbeView.swiftconstvalues",
+    "dependencies" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/AudioProbeView.d",
+    "diagnostics" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/AudioProbeView.dia",
+    "index-unit-output-path" : "/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/AudioProbeView.o",
+    "llvm-bc" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/AudioProbeView.bc",
+    "object" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/AudioProbeView.o",
+    "swift-dependencies" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/AudioProbeView.swiftdeps",
+    "swiftmodule" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/AudioProbeView~partial.swiftmodule"
+  },
+  "/Users/laurazhang/code/watch-gestures/WatchGesturesNative/WatchGesturesNative Watch App/CSVStore.swift" : {
+    "const-values" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/CSVStore.swiftconstvalues",
+    "dependencies" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/CSVStore.d",
+    "diagnostics" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/CSVStore.dia",
+    "index-unit-output-path" : "/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/CSVStore.o",
+    "llvm-bc" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/CSVStore.bc",
+    "object" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/CSVStore.o",
+    "swift-dependencies" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/CSVStore.swiftdeps",
+    "swiftmodule" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/CSVStore~partial.swiftmodule"
+  },
+  "/Users/laurazhang/code/watch-gestures/WatchGesturesNative/WatchGesturesNative Watch App/CadenceMotionCapture.swift" : {
+    "const-values" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/CadenceMotionCapture.swiftconstvalues",
+    "dependencies" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/CadenceMotionCapture.d",
+    "diagnostics" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/CadenceMotionCapture.dia",
+    "index-unit-output-path" : "/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/CadenceMotionCapture.o",
+    "llvm-bc" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/CadenceMotionCapture.bc",
+    "object" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/CadenceMotionCapture.o",
+    "swift-dependencies" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/CadenceMotionCapture.swiftdeps",
+    "swiftmodule" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/CadenceMotionCapture~partial.swiftmodule"
+  },
+  "/Users/laurazhang/code/watch-gestures/WatchGesturesNative/WatchGesturesNative Watch App/ContentView.swift" : {
+    "const-values" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/ContentView.d",
+    "diagnostics" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/ContentView.dia",
+    "index-unit-output-path" : "/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/ContentView.o",
+    "llvm-bc" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/ContentView.bc",
+    "object" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/ContentView.o",
+    "swift-dependencies" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/ContentView.swiftdeps",
+    "swiftmodule" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/ContentView~partial.swiftmodule"
+  },
+  "/Users/laurazhang/code/watch-gestures/WatchGesturesNative/WatchGesturesNative Watch App/FingerLabel.swift" : {
+    "const-values" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/FingerLabel.swiftconstvalues",
+    "dependencies" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/FingerLabel.d",
+    "diagnostics" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/FingerLabel.dia",
+    "index-unit-output-path" : "/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/FingerLabel.o",
+    "llvm-bc" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/FingerLabel.bc",
+    "object" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/FingerLabel.o",
+    "swift-dependencies" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/FingerLabel.swiftdeps",
+    "swiftmodule" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/FingerLabel~partial.swiftmodule"
+  },
+  "/Users/laurazhang/code/watch-gestures/WatchGesturesNative/WatchGesturesNative Watch App/HapticProbe.swift" : {
+    "const-values" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/HapticProbe.swiftconstvalues",
+    "dependencies" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/HapticProbe.d",
+    "diagnostics" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/HapticProbe.dia",
+    "index-unit-output-path" : "/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/HapticProbe.o",
+    "llvm-bc" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/HapticProbe.bc",
+    "object" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/HapticProbe.o",
+    "swift-dependencies" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/HapticProbe.swiftdeps",
+    "swiftmodule" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/HapticProbe~partial.swiftmodule"
+  },
+  "/Users/laurazhang/code/watch-gestures/WatchGesturesNative/WatchGesturesNative Watch App/MotionRecorder.swift" : {
+    "const-values" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/MotionRecorder.swiftconstvalues",
+    "dependencies" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/MotionRecorder.d",
+    "diagnostics" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/MotionRecorder.dia",
+    "index-unit-output-path" : "/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/MotionRecorder.o",
+    "llvm-bc" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/MotionRecorder.bc",
+    "object" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/MotionRecorder.o",
+    "swift-dependencies" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/MotionRecorder.swiftdeps",
+    "swiftmodule" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/MotionRecorder~partial.swiftmodule"
+  },
+  "/Users/laurazhang/code/watch-gestures/WatchGesturesNative/WatchGesturesNative Watch App/SensorEventStore.swift" : {
+    "const-values" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/SensorEventStore.swiftconstvalues",
+    "dependencies" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/SensorEventStore.d",
+    "diagnostics" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/SensorEventStore.dia",
+    "index-unit-output-path" : "/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/SensorEventStore.o",
+    "llvm-bc" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/SensorEventStore.bc",
+    "object" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/SensorEventStore.o",
+    "swift-dependencies" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/SensorEventStore.swiftdeps",
+    "swiftmodule" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/SensorEventStore~partial.swiftmodule"
+  },
+  "/Users/laurazhang/code/watch-gestures/WatchGesturesNative/WatchGesturesNative Watch App/SpeakerToneRunner.swift" : {
+    "const-values" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/SpeakerToneRunner.swiftconstvalues",
+    "dependencies" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/SpeakerToneRunner.d",
+    "diagnostics" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/SpeakerToneRunner.dia",
+    "index-unit-output-path" : "/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/SpeakerToneRunner.o",
+    "llvm-bc" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/SpeakerToneRunner.bc",
+    "object" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/SpeakerToneRunner.o",
+    "swift-dependencies" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/SpeakerToneRunner.swiftdeps",
+    "swiftmodule" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/SpeakerToneRunner~partial.swiftmodule"
+  },
+  "/Users/laurazhang/code/watch-gestures/WatchGesturesNative/WatchGesturesNative Watch App/TrialManifestStore.swift" : {
+    "const-values" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/TrialManifestStore.swiftconstvalues",
+    "dependencies" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/TrialManifestStore.d",
+    "diagnostics" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/TrialManifestStore.dia",
+    "index-unit-output-path" : "/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/TrialManifestStore.o",
+    "llvm-bc" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/TrialManifestStore.bc",
+    "object" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/TrialManifestStore.o",
+    "swift-dependencies" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/TrialManifestStore.swiftdeps",
+    "swiftmodule" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/TrialManifestStore~partial.swiftmodule"
+  },
+  "/Users/laurazhang/code/watch-gestures/WatchGesturesNative/WatchGesturesNative Watch App/WatchConnectivityExporter.swift" : {
+    "const-values" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/WatchConnectivityExporter.swiftconstvalues",
+    "dependencies" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/WatchConnectivityExporter.d",
+    "diagnostics" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/WatchConnectivityExporter.dia",
+    "index-unit-output-path" : "/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/WatchConnectivityExporter.o",
+    "llvm-bc" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/WatchConnectivityExporter.bc",
+    "object" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/WatchConnectivityExporter.o",
+    "swift-dependencies" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/WatchConnectivityExporter.swiftdeps",
+    "swiftmodule" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/WatchConnectivityExporter~partial.swiftmodule"
+  },
+  "/Users/laurazhang/code/watch-gestures/WatchGesturesNative/WatchGesturesNative Watch App/WatchGesturesNativeApp.swift" : {
+    "const-values" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/WatchGesturesNativeApp.swiftconstvalues",
+    "dependencies" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/WatchGesturesNativeApp.d",
+    "diagnostics" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/WatchGesturesNativeApp.dia",
+    "index-unit-output-path" : "/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/WatchGesturesNativeApp.o",
+    "llvm-bc" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/WatchGesturesNativeApp.bc",
+    "object" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/WatchGesturesNativeApp.o",
+    "swift-dependencies" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/WatchGesturesNativeApp.swiftdeps",
+    "swiftmodule" : "/Users/laurazhang/code/watch-gestures/.DerivedDataCadence/Build/Intermediates.noindex/WatchGesturesNative.build/Debug-watchos/WatchGesturesNative Watch App.build/Objects-normal/arm64_32/WatchGesturesNativeApp~partial.swiftmodule"
+  }
+}

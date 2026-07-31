@@ -1,0 +1,44 @@
+{
+  "buildCommand" : {
+    "command" : "build",
+    "skipDependencies" : false,
+    "style" : "buildAndRun"
+  },
+  "configuredTargets" : [
+    {
+      "guid" : "7c85c0f7aa80ef9fcfbd6569ea0d3df5c72f5591e52c80ec299b6423532b8bfc"
+    }
+  ],
+  "containerPath" : "/Users/laurazhang/code/watch-gestures/WatchGesturesNative/WatchGesturesNative.xcodeproj",
+  "continueBuildingAfterErrors" : false,
+  "dependencyScope" : "workspace",
+  "enableIndexBuildArena" : false,
+  "hideShellScriptEnvironment" : false,
+  "parameters" : {
+    "action" : "build",
+    "configurationName" : "Debug",
+    "overrides" : {
+      "commandLine" : {
+        "table" : {
+          "CODE_SIGNING_ALLOWED" : "NO",
+          "OBJROOT" : "/Users/laurazhang/code/watch-gestures/.DerivedDataHybridTarget/Intermediates",
+          "SDKROOT" : "watchos26.5",
+          "SHARED_PRECOMPS_DIR" : "/Users/laurazhang/code/watch-gestures/.DerivedDataHybridTarget/PrecompiledHeaders",
+          "SYMROOT" : "/Users/laurazhang/code/watch-gestures/.DerivedDataHybridTarget/Products"
+        }
+      },
+      "synthesized" : {
+        "table" : {
+          "ACTION" : "build",
+          "ENABLE_PREVIEWS" : "NO",
+          "ENABLE_XOJIT_PREVIEWS" : "NO"
+        }
+      }
+    }
+  },
+  "showNonLoggedProgress" : true,
+  "useDryRun" : false,
+  "useImplicitDependencies" : false,
+  "useLegacyBuildLocations" : false,
+  "useParallelTargets" : true
+}

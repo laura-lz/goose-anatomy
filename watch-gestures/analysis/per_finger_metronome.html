@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Per-finger feasibility cue</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #101214;
+      color: #f5f7f8;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; }
+    main { min-height: 100vh; display: grid; grid-template-rows: auto 1fr auto; }
+    header, footer {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px;
+      background: #1b1f22;
+      border: solid #343b40;
+      border-width: 0 0 1px;
+      flex-wrap: wrap;
+    }
+    footer { border-width: 1px 0 0; }
+    button {
+      min-height: 44px;
+      padding: 0 14px;
+      border: 1px solid #4b555c;
+      border-radius: 6px;
+      background: #282e32;
+      color: inherit;
+      font: inherit;
+      font-weight: 650;
+      cursor: pointer;
+    }
+    button[aria-pressed="true"] { background: #0d6f64; border-color: #34b8a7; }
+    button:disabled { opacity: 0.45; cursor: default; }
+    #cue {
+      display: grid;
+      place-content: center;
+      text-align: center;
+      min-height: 0;
+      background: #f3f6f7;
+      color: #111517;
+      transition: background 80ms linear, color 80ms linear;
+    }
+    #cue.flex { background: #146c62; color: white; }
+    #cue.still { background: #263038; color: white; }
+    #state { font-size: clamp(62px, 15vh, 146px); font-weight: 800; line-height: 1; }
+    #detail { margin-top: 20px; font-size: 24px; }
+    #time { min-width: 78px; text-align: center; font-variant-numeric: tabular-nums; }
+  </style>
+</head>
+<body>
+<main>
+  <header aria-label="Test block">
+    <button data-mode="still_start" aria-pressed="true">1 Still</button>
+    <button data-mode="all" aria-pressed="false">2 All</button>
+    <button data-mode="thumb" aria-pressed="false">3 Thumb</button>
+    <button data-mode="index" aria-pressed="false">4 Index</button>
+    <button data-mode="pinky" aria-pressed="false">5 Pinky</button>
+    <button data-mode="still_end" aria-pressed="false">6 Still</button>
+  </header>
+  <section id="cue" class="still" aria-live="polite">
+    <div id="state">READY</div>
+    <div id="detail">Match this block on the Watch</div>
+  </section>
+  <footer>
+    <button id="start">Start</button>
+    <button id="reset" disabled>Reset</button>
+    <output id="time">90.0 s</output>
+  </footer>
+</main>
+<script>
+  const duration = 90;
+  const labels = {
+    still_start: 'STAY STILL', still_end: 'STAY STILL', all: 'ALL FINGERS',
+    thumb: 'THUMB ONLY', index: 'INDEX ONLY', pinky: 'PINKY ONLY'
+  };
+  const buttons = [...document.querySelectorAll('[data-mode]')];
+  const cue = document.querySelector('#cue');
+  const state = document.querySelector('#state');
+  const detail = document.querySelector('#detail');
+  const start = document.querySelector('#start');
+  const reset = document.querySelector('#reset');
+  const time = document.querySelector('#time');
+  let mode = 'still_start';
+  let startedAt = null;
+  let frame = null;
+
+  function isStill() { return mode.startsWith('still'); }
+  function selectMode(next) {
+    if (startedAt !== null) return;
+    mode = next;
+    buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.mode === mode)));
+    render(0);
+  }
+  function render(elapsed) {
+    const remaining = Math.max(0, duration - elapsed);
+    time.textContent = `${remaining.toFixed(1)} s`;
+    if (isStill()) {
+      cue.className = 'still';
+      state.textContent = startedAt === null ? 'READY' : 'STAY STILL';
+      detail.textContent = 'Relax the hand and keep the wrist fixed';
+      return;
+    }
+    const flexed = elapsed % 1 >= 0.5;
+    cue.className = flexed ? 'flex' : '';
+    state.textContent = flexed ? 'FLEX' : 'RELAX';
+    detail.textContent = labels[mode];
+  }
+  function tick(now) {
+    const elapsed = (now - startedAt) / 1000;
+    render(elapsed);
+    if (elapsed >= duration) {
+      startedAt = null;
+      frame = null;
+      state.textContent = 'DONE';
+      detail.textContent = 'Export this Watch block before continuing';
+      start.disabled = false;
+      buttons.forEach(button => button.disabled = false);
+      return;
+    }
+    frame = requestAnimationFrame(tick);
+  }
+  buttons.forEach(button => button.addEventListener('click', () => selectMode(button.dataset.mode)));
+  start.addEventListener('click', () => {
+    startedAt = performance.now();
+    start.disabled = true;
+    reset.disabled = false;
+    buttons.forEach(button => button.disabled = true);
+    frame = requestAnimationFrame(tick);
+  });
+  reset.addEventListener('click', () => {
+    if (frame !== null) cancelAnimationFrame(frame);
+    frame = null;
+    startedAt = null;
+    start.disabled = false;
+    reset.disabled = true;
+    buttons.forEach(button => button.disabled = false);
+    render(0);
+  });
+  render(0);
+</script>
+</body>
+</html>
